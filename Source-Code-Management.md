@@ -70,7 +70,6 @@ In order to push the newly created tag, use one of the two following menus:
 It opens a dialog box:
 ![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag1.png))
 ![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag2.png))
-![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag3.png))
 
 ### Checkout a Tagged Version
 Be careful: when a tagged version is obtained using the command `git checkout `_num\_version_, the directory is put in a **detached branch**. It is sufficient to peer at the state of the state for a given version, but if modifications have to be made to the code, you should create a "maintenance branch", as is described in the next section.

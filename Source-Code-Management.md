@@ -16,5 +16,11 @@
   * if there are untracked files, should they be added to the source code repository?
     * if the answer is yes, then use `git add` and `git commit`;
     * if the answer is no, consider to add the files in `.gitignore` so that they are no more displayed 
-  
+
+#### Using Netbeans
+1. Open the _git commit_ window by either:
+  * using the menu entry "Team/Commit"
+  * using the right-click entry "Git/Commit"
+2. Note that by default, Netbeans set all the files added or modified a being selected for the current commit. If you prefer to make several commits instead (e.g. to clearly separate the addition of several functionalities), you have to unselect the files to commit later.
+ 
 ### Make an Annotated Tag  

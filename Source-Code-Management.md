@@ -68,8 +68,13 @@ In order to push the newly created tag, use one of the two following menus:
 2. in the right-click menu: "Git/Remote/Push..." 
 
 It opens a dialog box:
-![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag1.png))
-![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag2.png))
+![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag1.png)
+Click on "Next".
+
+![Remote Push Window, First Panel](https://github.com/Wimmics/corese/wiki/pushTag2.png)
+In this panel, you must specify which tag has to be pushed: they have the prefix "tags/..." and note the [A] to indicate it will add the tag to the remote repository. Select the tag that has been added.
+
+The third panel is not displayed here: you only should have to launch the push by clicking on "Finish". 
 
 ### Checkout a Tagged Version
 Be careful: when a tagged version is obtained using the command `git checkout `_num\_version_, the directory is put in a **detached branch**. It is sufficient to peer at the state of the state for a given version, but if modifications have to be made to the code, you should create a "maintenance branch", as is described in the next section.

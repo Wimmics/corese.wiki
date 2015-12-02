@@ -31,7 +31,7 @@
 In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
 ### Check that All the Code is Committed 
-#### Deployment Prerequisite
+#### Maven Deployment Prerequisite
 If you plan to deploy (i.e. send to a maven repository) the version tagged, then the file `${CORESE_ROOT}/pom.xml` must be updated: `<version>...</version>` must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
   * `x.y.z` stands for the version number;
   * the presence of optional -SNAPSHOT suffix changes which deployment server will be used.
@@ -121,3 +121,20 @@ Enter:
 2. create a branch tracking the modifications that will be made to this tagged version.   
    Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)
+
+### Maven Deployment
+
+#### Command Line
+`cd {CORESE_ROOT} && git deploy -Dmaven.test.skip=true`
+
+#### Netbeans 
+
+* Right-click on the project in the Projects panel;
+* Select the `Custom/Goals...` entry;
+
+![Custom/Goals Menu]{https://github.com/Wimmics/corese/wiki/deployMaven1.png)
+
+* Set "Goals" to "deploy" and add "-Dmaven.test.skip=true" as a property.
+
+![Custom/Goals Menu]{https://github.com/Wimmics/corese/wiki/deployMaven2.png)
+

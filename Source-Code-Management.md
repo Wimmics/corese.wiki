@@ -136,9 +136,9 @@ Enter:
 * Right-click on the project in the Projects panel;
 * Select the `Custom/Goals...` entry;
 
-![Custom/Goals Menu]{https://github.com/Wimmics/corese/wiki/deployMaven1.png)
+![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven1.png)
 
 * Set "Goals" to "deploy" and add "-Dmaven.test.skip=true" as a property.
 
-![Custom/Goals Menu]{https://github.com/Wimmics/corese/wiki/deployMaven2.png)
+![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven2.png)
 

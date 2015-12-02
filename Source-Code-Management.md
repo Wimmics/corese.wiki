@@ -83,6 +83,7 @@ Be careful: when a tagged version is obtained using the command `git checkout `_
 
 #### Command Line 
 The following command:
+
 1. creates a branch named branch_ _num\_version_;
 2. the new branch contains the code as for the version _num\_version_;
 3. the local repository, i.e. your directory, is switched to the new branch. 
@@ -92,3 +93,17 @@ The following command:
 I you are unsure of the branch currently active, it can be known with the command `git branch`. 
 
 #### Netbeans
+
+* In order to see the current branch for your repository, check that "View/Show Versioning Labels" is set. It displays in the "Projects" panel the current branch for any versioned project. 
+
+* Open the dialog for branch creation either using:
+  1. the menu "Team / Branch/Tag / Create Branch"
+  2. the right-click menu "Git / Branch/Tag / Create Branch".
+
+Both open the following dialog box:
+![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag1.png)
+
+Enter:
+1. the name of the tag that has been given to the version you are interested for;
+2. create a branch tracking the modifications that will be made to this tagged version. Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
+![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)

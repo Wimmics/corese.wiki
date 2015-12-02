@@ -24,11 +24,12 @@
   1. tagged
   2. branched if some bug-correction is required for the delivered version.
 
-## How to Make a New Delivery
+## How to Make a New Delivery (i.e. tagging and branching)
+
 
 In the following, `${CORESE_DIR}` is the root directory of the Corese source code.
 
-### Check that All the Code is Committed
+### Check that All the Code is Committed 
 
 #### Command Line
 1. in the directory you installed Corese, run the command `git status`.
@@ -59,8 +60,11 @@ Open the creation tag dialog box either by:
 2. using the right-click menu "Git / Branch/Tag / Create Tag...".
 
 Both menus open the following dialog box, where the name of the tag and a message must be provided.
+
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/createTag.png)
 
+### Checkout a Tagged Version
+Be careful: when a tagged version is obtained using the command `git checkout `_num\_version_, the directory is put in a **detached branch**. It is sufficient to peer at the state of the state for a given version, but if modifications have to be made to the code, you should create a "maintenance branch", as is described in the next section.
 
 ### Create a Maintenance Branch
 

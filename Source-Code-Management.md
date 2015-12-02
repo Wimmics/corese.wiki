@@ -28,9 +28,16 @@
 ## How to Make a New Delivery (i.e. tagging and branching)
 
 
-In the following, `${CORESE_DIR}` is the root directory of the Corese source code.
+In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
 ### Check that All the Code is Committed 
+#### Deployment Prerequisite
+If you plan to deploy (i.e. send to a maven repository) the version tagged, then the file `${CORESE_ROOT}/pom.xml` must be updated: `<version>...</version>` must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
+  * `x.y.z` stands for the version number;
+  * the presence of optional -SNAPSHOT suffix changes which deployment server will be used.
+
+  * If the version is a snapshot (i.e. the version is suffixed with -SNAPSHOT), then the repository described in the `<snapshotRepository` section will be used. 
+  * If the version is not a snapshot, then the repository described at the`<repository>` section will be used.
 
 #### Command Line
 1. in the directory you installed Corese, run the command `git status`.
@@ -52,7 +59,7 @@ In the following, `${CORESE_DIR}` is the root directory of the Corese source cod
 #### Command Line
 To create an annotated tag _num\_version_:
 
-`cd ${CORESE_DIR} && git tag -a `_num\_version_
+`cd ${CORESE_ROOT} && git tag -a `_num\_version_
 `git push --tags`
 
 #### Netbeans
@@ -91,7 +98,7 @@ The following command:
 
 `git branch -b branch_`_num\_version_ _num\_version_
 
-I you are unsure of the branch currently active, it can be known with the command `git branch`. 
+If you are unsure of the branch currently active, it can be known with the command `git branch`. 
 
 #### Netbeans
 
@@ -105,6 +112,8 @@ Both open the following dialog box:
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag1.png)
 
 Enter:
+
 1. the name of the tag that has been given to the version you are interested for;
-2. create a branch tracking the modifications that will be made to this tagged version. Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
+2. create a branch tracking the modifications that will be made to this tagged version.   
+   Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)

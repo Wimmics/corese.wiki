@@ -34,3 +34,15 @@ To create an annotated tag _num\_version_:
 `cd ${CORESE_DIR} && git tag -a `_num\_version_
 
 ### Create a Maintenance Branch
+
+#### Command Line 
+The following command:
+1. creates a branch named branch_ _num\_version_;
+2. the new branch contains the code as for the version _num\_version_;
+3. the local repository, i.e. your directory, is switched to the new branch. 
+
+`git branch -b branch_`_num\_version_ _num\_version_
+
+I you are unsure of the branch currently active, it can be known with the command `git branch`. 
+
+#### Netbeans

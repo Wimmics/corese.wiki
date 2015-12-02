@@ -22,7 +22,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Source Code Management
 ## General Organisation
 * master is for the day-to-day development, i.e. the version in master is a work-in-progress version;
 * whenever a work-in-progress version is judged as stable enough, it can be:

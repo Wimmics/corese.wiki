@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Source Code Management](#source-code-management)
+  - [General Organisation](#general-organisation)
+  - [How to Make a New Delivery](#how-to-make-a-new-delivery)
+    - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
+      - [Command Line](#command-line)
+      - [Using Netbeans](#using-netbeans)
+    - [Make an Annotated Tag](#make-an-annotated-tag)
+      - [Command Line](#command-line-1)
+      - [Netbeans](#netbeans)
+    - [Create a Maintenance Branch](#create-a-maintenance-branch)
+      - [Command Line](#command-line-2)
+      - [Netbeans](#netbeans-1)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Source Code Management
 ## General Organisation
 * master is for the day-to-day development, i.e. the version in master is a work-in-progress version;

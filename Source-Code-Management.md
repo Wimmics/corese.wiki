@@ -33,6 +33,8 @@ To create an annotated tag _num\_version_:
 
 `cd ${CORESE_DIR} && git tag -a `_num\_version_
 
+#### Netbeans
+
 ### Create a Maintenance Branch
 
 #### Command Line 

@@ -54,10 +54,13 @@ To create an annotated tag _num\_version_:
 `git push --tags`
 
 #### Netbeans
+Open the creation tag dialog box either by:
+1. using the entry in the menu "Team / Branch/Tag / Create Tag..."
+2. using the right-click menu "Git / Branch/Tag / Create Tag...".
 
-* In the menu "Team / Branch/Tag / Create Tag..."
+Both menus open the following dialog box, where the name of the tag and a message must be provided.
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/createTag.png)
-*
+
 
 ### Create a Maintenance Branch
 

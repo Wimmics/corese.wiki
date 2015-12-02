@@ -26,7 +26,11 @@ In the following, `${CORESE_DIR}` is the root directory of the Corese source cod
 2. Note that by default, Netbeans set all the files added or modified a being selected for the current commit. If you prefer to make several commits instead (e.g. to clearly separate the addition of several functionalities), you have to unselect the files to commit later.
  
 ### Make an Annotated Tag  
+Note that a tag in git is only a pointer to a given version. If modifications are required, for example caused by maintenance of the tagged version, then a branch has to be created: see [how to create a maintenance branch](# Create a Maintenance Branch)
+
 #### Command Line
-To create a tag _num\_version_:
+To create an annotated tag _num\_version_:
 
 `cd ${CORESE_DIR} && git tag -a `_num\_version_
+
+### Create a Maintenance Branch

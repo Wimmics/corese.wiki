@@ -56,7 +56,7 @@ To create an annotated tag _num\_version_:
 #### Netbeans
 
 * In the menu "Team / Branch/Tag / Create Tag..."
-![Creating Tag Dialog](file://./createTag.png)
+![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/createTag.png)
 *
 
 ### Create a Maintenance Branch

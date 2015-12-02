@@ -7,6 +7,8 @@
 
 ## How to Make a New Delivery
 
+In the following, `${CORESE_DIR}` is the root directory of the Corese source code.
+
 ### Check that All the Code is Committed
 
 #### Command Line
@@ -24,3 +26,7 @@
 2. Note that by default, Netbeans set all the files added or modified a being selected for the current commit. If you prefer to make several commits instead (e.g. to clearly separate the addition of several functionalities), you have to unselect the files to commit later.
  
 ### Make an Annotated Tag  
+#### Command Line
+To create a tag _num\_version_:
+
+`cd ${CORESE_DIR} && git tag -a `_num\_version_

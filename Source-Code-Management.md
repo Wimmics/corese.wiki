@@ -6,6 +6,7 @@
   - [General Organisation](#general-organisation)
   - [How to Make a New Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
     - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
+      - [Maven Deployment Prerequisite](#maven-deployment-prerequisite)
       - [Command Line](#command-line)
       - [Using Netbeans](#using-netbeans)
     - [Make an Annotated Tag](#make-an-annotated-tag)
@@ -15,6 +16,9 @@
     - [Create a Maintenance Branch](#create-a-maintenance-branch)
       - [Command Line](#command-line-2)
       - [Netbeans](#netbeans-1)
+    - [Maven Deployment](#maven-deployment)
+      - [Command Line](#command-line-3)
+      - [Netbeans](#netbeans-2)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

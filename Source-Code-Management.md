@@ -2,39 +2,38 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Source Code Management](#source-code-management)
-  - [General Organisation](#general-organisation)
-  - [How to Make a New Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
-    - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
-      - [Maven Deployment Prerequisite](#maven-deployment-prerequisite)
-      - [Command Line](#command-line)
-      - [Using Netbeans](#using-netbeans)
-    - [Make an Annotated Tag](#make-an-annotated-tag)
-      - [Command Line](#command-line-1)
-      - [Netbeans](#netbeans)
-    - [Checkout a Tagged Version](#checkout-a-tagged-version)
-    - [Create a Maintenance Branch](#create-a-maintenance-branch)
-      - [Command Line](#command-line-2)
-      - [Netbeans](#netbeans-1)
-    - [Maven Deployment](#maven-deployment)
-      - [Command Line](#command-line-3)
-      - [Netbeans](#netbeans-2)
+- [General Organisation](#general-organisation)
+- [How to Make a New Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
+  - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
+    - [Maven Deployment Prerequisite](#maven-deployment-prerequisite)
+    - [Command Line](#command-line)
+    - [Using Netbeans](#using-netbeans)
+  - [Make an Annotated Tag](#make-an-annotated-tag)
+    - [Command Line](#command-line-1)
+    - [Netbeans](#netbeans)
+  - [Checkout a Tagged Version](#checkout-a-tagged-version)
+  - [Create a Maintenance Branch](#create-a-maintenance-branch)
+    - [Command Line](#command-line-2)
+    - [Netbeans](#netbeans-1)
+  - [Maven Deployment](#maven-deployment)
+    - [Command Line](#command-line-3)
+    - [Netbeans](#netbeans-2)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## General Organisation
+# General Organisation
 * master is for the day-to-day development, i.e. the version in master is a work-in-progress version;
 * whenever a work-in-progress version is judged as stable enough, it can be:
   1. tagged
   2. branched if some bug-correction is required for the delivered version.
 
-## How to Make a New Delivery (i.e. tagging and branching)
+# How to Make a New Delivery (i.e. tagging and branching)
 
 
 In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
-### Check that All the Code is Committed 
-#### Maven Deployment Prerequisite
+## Check that All the Code is Committed 
+### Maven Deployment Prerequisite
 If you plan to deploy (i.e. send to a maven repository) the version tagged, then the file `${CORESE_ROOT}/pom.xml` must be updated: `<version>...</version>` must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
   * `x.y.z` stands for the version number;
   * the presence of optional -SNAPSHOT suffix changes which deployment server will be used.
@@ -42,7 +41,7 @@ If you plan to deploy (i.e. send to a maven repository) the version tagged, then
   * If the version is a snapshot (i.e. the version is suffixed with -SNAPSHOT), then the repository described in the `<snapshotRepository` section will be used. 
   * If the version is not a snapshot, then the repository described at the`<repository>` section will be used.
 
-#### Command Line
+### Command Line
 1. in the directory you installed Corese, run the command `git status`.
 2. Check that:
   * there is no modified file remaining. If that is the case, commit them.
@@ -50,23 +49,23 @@ If you plan to deploy (i.e. send to a maven repository) the version tagged, then
     * if the answer is yes, then use `git add` and `git commit`;
     * if the answer is no, consider to add the files in `.gitignore` so that they are no more displayed 
 
-#### Using Netbeans
+### Using Netbeans
 1. Open the _git commit_ window by either:
   * using the menu entry "Team/Commit"
   * using the right-click entry "Git/Commit"
 2. Note that by default, Netbeans set all the files added or modified a being selected for the current commit. If you prefer to make several commits instead (e.g. to clearly separate the addition of several functionalities), you have to unselect the files to commit later.
  
-### Make an Annotated Tag  
+## Make an Annotated Tag  
 * Note that a tag in git is only a pointer to a given version. If modifications are required, for example caused by maintenance of the tagged version, then a branch has to be created: see [how to create a maintenance branch](# Create a Maintenance Branch)
 * tags are not automatically pushed, so it has to be specified.
 
-#### Command Line
+### Command Line
 To create an annotated tag _num\_version_:
 
 `cd ${CORESE_ROOT} && git tag -a `_num\_version_
 `git push --tags`
 
-#### Netbeans
+### Netbeans
 Open the creation tag dialog box either by:
 
 1. using the entry in the menu "Team / Branch/Tag / Create Tag..."
@@ -90,12 +89,12 @@ In this panel, you must specify which tag has to be pushed: they have the prefix
 
 The third panel is not displayed here: you only should have to launch the push by clicking on "Finish". 
 
-### Checkout a Tagged Version
+## Checkout a Tagged Version
 Be careful: when a tagged version is obtained using the command `git checkout `_num\_version_, the directory is put in a **detached branch**. It is sufficient to peer at the state of the state for a given version, but if modifications have to be made to the code, you should create a "maintenance branch", as is described in the next section.
 
-### Create a Maintenance Branch
+## Create a Maintenance Branch
 
-#### Command Line 
+### Command Line 
 The following command:
 
 1. creates a branch named branch_ _num\_version_;
@@ -106,7 +105,7 @@ The following command:
 
 If you are unsure of the branch currently active, it can be known with the command `git branch`. 
 
-#### Netbeans
+### Netbeans
 
 * In order to see the current branch for your repository, check that "View/Show Versioning Labels" is set. It displays in the "Projects" panel the current branch for any versioned project. 
 
@@ -125,12 +124,12 @@ Enter:
    Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)
 
-### Maven Deployment
+## Maven Deployment
 
-#### Command Line
+### Command Line
 `cd {CORESE_ROOT} && git deploy -Dmaven.test.skip=true`
 
-#### Netbeans 
+### Netbeans 
 
 * Right-click on the project in the Projects panel;
 * Select the `Custom/Goals...` entry;

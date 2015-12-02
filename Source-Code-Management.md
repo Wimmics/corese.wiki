@@ -56,6 +56,7 @@ If you plan to deploy (i.e. send to a maven repository) the version tagged, then
 ### Make an Annotated Tag  
 * Note that a tag in git is only a pointer to a given version. If modifications are required, for example caused by maintenance of the tagged version, then a branch has to be created: see [how to create a maintenance branch](# Create a Maintenance Branch)
 * tags are not automatically pushed, so it has to be specified.
+
 #### Command Line
 To create an annotated tag _num\_version_:
 
@@ -64,6 +65,7 @@ To create an annotated tag _num\_version_:
 
 #### Netbeans
 Open the creation tag dialog box either by:
+
 1. using the entry in the menu "Team / Branch/Tag / Create Tag..."
 2. using the right-click menu "Git / Branch/Tag / Create Tag...".
 
@@ -72,6 +74,7 @@ Both menus open the following dialog box, where the name of the tag and a messag
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/createTag.png)
 
 In order to push the newly created tag, use one of the two following menus:
+
 1. in the main menu bar: "Team/Remote/Push..."
 2. in the right-click menu: "Git/Remote/Push..." 
 
@@ -105,6 +108,7 @@ If you are unsure of the branch currently active, it can be known with the comma
 * In order to see the current branch for your repository, check that "View/Show Versioning Labels" is set. It displays in the "Projects" panel the current branch for any versioned project. 
 
 * Open the dialog for branch creation either using:
+
   1. the menu "Team / Branch/Tag / Create Branch"
   2. the right-click menu "Git / Branch/Tag / Create Branch".
 

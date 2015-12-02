@@ -28,9 +28,16 @@
 ## How to Make a New Delivery (i.e. tagging and branching)
 
 
-In the following, `${CORESE_DIR}` is the root directory of the Corese source code.
+In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
 ### Check that All the Code is Committed 
+#### Deployment Prerequisite
+If you plan to deploy (i.e. send to a maven repository) the version tagged, then the file `${CORESE_ROOT}/pom.xml` must be updated: `<version>...</version>` must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
+  * `x.y.z` stands for the version number;
+  * the presence of optional -SNAPSHOT suffix changes which deployment server will be used.
+
+  * If the version is a snapshot (i.e. the version is suffixed with -SNAPSHOT), then the repository described in the `<snapshotRepository` section will be used. 
+  * If the version is not a snapshot, then the repository described at the`<repository>` section will be used.
 
 #### Command Line
 1. in the directory you installed Corese, run the command `git status`.
@@ -52,7 +59,7 @@ In the following, `${CORESE_DIR}` is the root directory of the Corese source cod
 #### Command Line
 To create an annotated tag _num\_version_:
 
-`cd ${CORESE_DIR} && git tag -a `_num\_version_
+`cd ${CORESE_ROOT} && git tag -a `_num\_version_
 `git push --tags`
 
 #### Netbeans

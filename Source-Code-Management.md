@@ -91,7 +91,7 @@ The following command:
 
 `git branch -b branch_`_num\_version_ _num\_version_
 
-I you are unsure of the branch currently active, it can be known with the command `git branch`. 
+If you are unsure of the branch currently active, it can be known with the command `git branch`. 
 
 #### Netbeans
 
@@ -105,6 +105,8 @@ Both open the following dialog box:
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag1.png)
 
 Enter:
+
 1. the name of the tag that has been given to the version you are interested for;
-2. create a branch tracking the modifications that will be made to this tagged version. Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
+2. create a branch tracking the modifications that will be made to this tagged version.   
+   Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
 ![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)

@@ -57,7 +57,6 @@ Do not forget to update the file pom.xml files: the `<version>...</version>` par
  
 ## Create an Annotated Tag  
 * Note that a tag in git is only a pointer to a given version. If modifications are required, for example caused by maintenance of the tagged version, then a branch has to be created: see [how to create a maintenance branch](# Create a Maintenance Branch)
-*
 * tags are not automatically pushed, so it has to be specified.
 
 ### Command Line
@@ -116,14 +115,13 @@ If you are unsure of the branch currently active, it can be known with the comma
   2. the right-click menu "Git / Branch/Tag / Create Branch".
 
 Both open the following dialog box:
-![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag1.png)
+![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag.png)
 
 Enter:
 
 1. the name of the tag that has been given to the version you are interested for;
 2. create a branch tracking the modifications that will be made to this tagged version.   
    Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
-![Creating Tag Dialog](https://github.com/Wimmics/corese/wiki/checkoutTag2.png)
 
 ## Maven Deployment
 

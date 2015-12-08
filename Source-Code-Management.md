@@ -33,8 +33,8 @@
 In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
 ## Check that All the Code is Committed 
-### Maven Deployment Prerequisite
-If you plan to deploy (i.e. send to a maven repository) the version tagged, then the file `${CORESE_ROOT}/pom.xml` must be updated: `<version>...</version>` must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
+### Update the Version Number in the pom.xml
+Do not forget to update the file pom.xml files: the `<version>...</version>` parts must be changed to an expression of the form: <version>x.y.z[-SNAPSHOT]</version> where
   * `x.y.z` stands for the version number;
   * the presence of optional -SNAPSHOT suffix changes which deployment server will be used.
 
@@ -139,4 +139,3 @@ Enter:
 * Set "Goals" to "deploy" and add "-Dmaven.test.skip=true" as a property.
 
 ![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven2.png)
-

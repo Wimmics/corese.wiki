@@ -57,6 +57,7 @@ Do not forget to update the file pom.xml files: the `<version>...</version>` par
  
 ## Make an Annotated Tag  
 * Note that a tag in git is only a pointer to a given version. If modifications are required, for example caused by maintenance of the tagged version, then a branch has to be created: see [how to create a maintenance branch](# Create a Maintenance Branch)
+*
 * tags are not automatically pushed, so it has to be specified.
 
 ### Command Line

@@ -50,6 +50,9 @@ Note that the System tab is global to all the query tabs and cannot be closed.
 # Tutorial on the GUI Usage
 
 This tutorial is based on the [[Corese Server Tutorial|http://corese.inria.fr/srv/tutorial/rdf]]. 
+Its purpose is **not** to teach SPARQL. If you intend to learn SPARQL, please refer to the [[Corese Server Tutorial|http://corese.inria.fr/srv/tutorial/rdf]]. 
+
+The purpose of this tutorial is to give an overview of how to use the Corese console.
 
 ## Load Data
 
@@ -68,7 +71,17 @@ In order to select all the triples of the graph:
 * open a new Query tab by clicking the "+" button next to "System";
 * enter the following SPARQL request in the upper panel;
 * click on "Query" button;
+
 You should obtain the following GUI:
 
 ![Select All Query](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_selectAll.png)
 
+The lower panel allows four representations of the results of a query:
+* the Graph tab displays:
+  * a graph if the request is a CONSTRUCT or DESCRIBE (see [picture][corese_construct]); 
+  * a tree when results are contained in an array, as with a SELECT.
+* the XML tab gives express the results as a RDF/XML file;
+* the Table tab contains the data returned as a spreadsheet where each column stands for one variable of the SELECT part of the request.
+
+[corese_construct]: https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_construct.png
+![Construct All Query][corese_construct]

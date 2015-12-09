@@ -10,6 +10,28 @@ You obtain the following window:
 
 ![Corese GUI](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_1.png)
 
+## Description of the GUI
+The Corese GUI is made of:
+* a single "System" tab, that gives the state of Corese;
+* various "Query" tabs where the user can interact through SPARQL queries with the data loaded in Corese.
+
+### System Tab
+When launching the application, the tab "System" is displayed and active. 
+This tab:
+
+1. lists the files loaded inside the Corese engine in its upper part;
+2. displays the log of events in the lower part.
+
+The following picture displays an example of System tab after loading some data.
+
+![Corese GUI](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_systemTab.png)
+
+Note that the System tab is global to all the query tabs and cannot be closed.
+
+
+### Query Tabs
+
+
 # Tutorial on the GUI Usage
 
 This tutorial is based on the [[Corese Server Tutorial|http://corese.inria.fr/srv/tutorial/rdf]]. 
@@ -25,3 +47,4 @@ The three following files have to be downloaded first:
 ### Load the Data in Corese:
 * In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [[human1|https://github.com/Wimmics/corese/wiki/Tutorial/human1.rdf]] file. Repeat the operation for the [[human2|https://github.com/Wimmics/corese/wiki/Tutorial/human2.rdf]] file.
 * Use the "File/Load Rule" menu to load the [[pragma|https://github.com/Wimmics/corese/wiki/Tutorial/pragma.ttl]] file.
+

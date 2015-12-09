@@ -39,7 +39,7 @@ This tab:
 
 The following picture displays an example of System tab after loading some data.
 
-![Corese GUI](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_systemTab.png)
+![System Tab](../Tutorial/coreseGUI_systemTab.png)
 
 Note that the System tab is global to all the query tabs and cannot be closed.
 
@@ -55,11 +55,11 @@ This tutorial is based on the [[Corese Server Tutorial|http://corese.inria.fr/sr
 
 ### Prerequisite: Download the Data 
 The three following files have to be downloaded first:
-* [[human1|https://github.com/Wimmics/corese/wiki/Tutorial/human1.rdf]]
-* [[human2|https://github.com/Wimmics/corese/wiki/Tutorial/human2.rdf]]
-* [[pragma|https://github.com/Wimmics/corese/wiki/Tutorial/pragma.ttl]]
+* [human1](../Tutorial/human1.rdf)
+* [human2](../Tutorial/human2.rdf)
+* [pragma](../Tutorial/pragma.ttl)
 
 ### Load the Data in Corese:
-* In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [[human1|https://github.com/Wimmics/corese/wiki/Tutorial/human1.rdf]] file. Repeat the operation for the [[human2|https://github.com/Wimmics/corese/wiki/Tutorial/human2.rdf]] file.
-* Use the "File/Load Rule" menu to load the [[pragma|https://github.com/Wimmics/corese/wiki/Tutorial/pragma.ttl]] file.
+* In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [human1](../Tutorial/human1.rdf) file. Repeat the operation for the [human2](../Tutorial/human2.rdf) file.
+* Use the "File/Load Rule" menu to load the [pragma](../Tutorial/pragma.ttl) file.
 

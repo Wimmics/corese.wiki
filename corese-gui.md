@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Launch the GUI](#launch-the-gui)
+  - [Description of the GUI](#description-of-the-gui)
+    - [System Tab](#system-tab)
+    - [Query Tabs](#query-tabs)
+- [Tutorial on the GUI Usage](#tutorial-on-the-gui-usage)
+  - [Load Data](#load-data)
+    - [Prerequisite: Download the Data](#prerequisite-download-the-data)
+    - [Load the Data in Corese:](#load-the-data-in-corese)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Launch the GUI
 
 To launch the Corese GUI:

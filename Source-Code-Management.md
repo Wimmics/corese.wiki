@@ -125,8 +125,12 @@ Enter:
 
 ## Maven Deployment
 
+The .jar (aka the artefacts) can be deployed to a maven server:
+* the i3s-public public server if the version is x.y.z;
+* the i3s-snapshots private server if the version is x.y.z-SNAPSHOT
+
 ### Command Line
-`cd {CORESE_ROOT} && git deploy -Dmaven.test.skip=true`
+`cd {CORESE_ROOT} && mvn deploy -Dmaven.test.skip=true`
 
 ### Netbeans 
 

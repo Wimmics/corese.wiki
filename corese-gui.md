@@ -80,8 +80,9 @@ The lower panel allows four representations of the results of a query:
 * the Graph tab displays:
   * a graph if the request is a CONSTRUCT or DESCRIBE (see [picture][corese_construct]); 
   * a tree when results are contained in an array, as with a SELECT.
-* the XML tab gives express the results as a RDF/XML file;
-* the Table tab contains the data returned as a spreadsheet where each column stands for one variable of the SELECT part of the request.
+* the [XML tab][corese_XMLTab] gives express the results as a RDF/XML file;
+* the [Table tab][corese_tableTab] contains the data returned as a spreadsheet where each column stands for one variable of the SELECT part of the request.
 
 [corese_construct]: https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_construct.png
-![Construct All Query][corese_construct]
+[corese_XMLTab]: https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_XMLTab.png
+[corese_tableTab]: https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_TableTab.png

@@ -39,7 +39,7 @@ This tab:
 
 The following picture displays an example of System tab after loading some data.
 
-![System Tab](../Tutorial/coreseGUI_systemTab.png)
+![System Tab](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_systemTab.png)
 
 Note that the System tab is global to all the query tabs and cannot be closed.
 
@@ -62,4 +62,3 @@ The three following files have to be downloaded first:
 ### Load the Data in Corese:
 * In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [human1](../Tutorial/human1.rdf) file. Repeat the operation for the [human2](../Tutorial/human2.rdf) file.
 * Use the "File/Load Rule" menu to load the [pragma](../Tutorial/pragma.ttl) file.
-

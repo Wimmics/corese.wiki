@@ -62,3 +62,13 @@ The three following files have to be downloaded first:
 ### Load the Data in Corese:
 * In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [human1](../Tutorial/human1.rdf) file. Repeat the operation for the [human2](../Tutorial/human2.rdf) file.
 * Use the "File/Load Rule" menu to load the [pragma](../Tutorial/pragma.ttl) file.
+
+### Select All the Triples
+In order to select all the triples of the graph:
+* open a new Query tab by clicking the "+" button next to "System";
+* enter the following SPARQL request in the upper panel;
+* click on "Query" button;
+You should obtain the following GUI:
+
+![Select All Query](https://github.com/Wimmics/corese/wiki/Tutorial/coreseGUI_selectAll.png)
+

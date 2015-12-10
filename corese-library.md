@@ -10,6 +10,7 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 ### Additions to the pom.xml
     
 #### Dependency Addition
+The following addition add the higher version of Corese found between 3.0 (included) and 4.0 (excluded).
 ```xml 
 <dependencies>
     ...
@@ -23,6 +24,8 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 ```
 
 #### Repository Addition
+The following lines add the i3s public repository in order to find the Corese dependencies. 
+
 ```xml
 <repositories>
 ...
@@ -36,6 +39,7 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 ```
 
 #### Addition of Assembly Plugin
+The following lines creates a jar including all dependencies at package stage. It defines also the main class that will be called by default in the jar.
 
 ```xml
 <build>

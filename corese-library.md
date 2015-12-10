@@ -35,6 +35,42 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 </repositories>
 ```
 
+#### Addition of Assembly Plugin
+
+```xml
+<build>
+...
+    <plugins>
+        ...
+        <plugin>
+        <artifactId>maven-assembly-plugin</artifactId>
+        <version>2.6</version>
+        <configuration>
+          <descriptorRefs>
+            <descriptorRef>jar-with-dependencies</descriptorRef>
+          </descriptorRefs>
+          <archive>
+              <manifest>
+                  <mainClass>fr.inria.coreseTutorial.App</mainClass>
+              </manifest>
+          </archive>
+        </configuration>
+        <executions>
+          <execution>
+            <id>make-assembly</id> <!-- this is used for inheritance merges -->
+            <phase>package</phase> <!-- bind to the packaging phase -->
+            <goals>
+              <goal>single</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      ...
+    </plugins>
+...
+</build>
+```
+
 ## Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java 
 
 ```java

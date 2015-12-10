@@ -1,4 +1,9 @@
-# Hello SPARQL World with Corese
+# Hello SPARQL World with Corese (command-line)
+
+## Creation of the maven Tutorial project
+```
+mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
+```
 
 ## Maven Configuration
 

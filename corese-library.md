@@ -7,8 +7,9 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 
 ## Maven Configuration
 
-### Addition to the pom.xml
+### Additions to the pom.xml
     
+#### Dependency Addition
 ```xml 
 <dependencies>
     ...
@@ -21,7 +22,20 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 </dependencies>
 ```
 
-## Edit the coreseTutorial/package fr.inria.coreseTutorial;
+#### Repository Addition
+```xml
+<repositories>
+...
+  <repository>
+    <id>releases</id>
+    <name>I3S Maven Releases Repository</name>
+    <url>http://nyx.unice.fr:9007/nexus/content/repositories/i3s-public</url>
+  </repository>
+...
+</repositories>
+```
+
+## Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java 
 
 ```java
 package fr.inria.coreseTutorial;

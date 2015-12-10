@@ -21,17 +21,35 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 </dependencies>
 ```
 
-## Addition to you ${HOME}/.m2/settings.xml
+## Edit the coreseTutorial/package fr.inria.coreseTutorial;
 
-```xml
-<server>
-    <id>i3s-thirdparty</id>
-</server>
-<server>
-    <id>i3s-releases</id>
-</server>
-<server>
-    <id>i3s-snapshots</id>
-    <username>i3s</username>
-</server>
+```java
+package fr.inria.coreseTutorial;
+import fr.inria.acacia.corese.exceptions.EngineException;
+import fr.inria.edelweiss.kgram.core.Mappings;
+import fr.inria.edelweiss.kgraph.core.Graph;
+import fr.inria.edelweiss.kgraph.query.QueryProcess;
+import fr.inria.edelweiss.kgtool.load.Load;
+import fr.inria.edelweiss.kgtool.print.ResultFormat;
+import fr.inria.edelweiss.kgtool.print.TripleFormat;
+/**
+ * Hello world!
+ *
+ */
+public class App
+{
+    public static void main( String[] args ) throws EngineException
+    {
+                Graph graph = Graph.create();
+                Load ld = Load.create(graph);
+                ld.load("human_2007_09_11.rdf");
+                QueryProcess exec = QueryProcess.create(graph);
+                String query = "select * where {?x ?p ?y}";
+                Mappings map = exec.query(query);
+                ResultFormat f1 = ResultFormat.create(map);
+                System.out.println(f1);
+                TripleFormat f2 = TripleFormat.create(graph);
+                System.out.println(f2);
+    }
+}
 ```

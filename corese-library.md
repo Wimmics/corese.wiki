@@ -1,4 +1,4 @@
-# Hello SPARQL World with Corese (command-line)
+# First Program with Corese (command-line)
 
 ## Creation of the maven Tutorial project
 ```

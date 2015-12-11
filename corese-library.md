@@ -1,5 +1,7 @@
 # First Program with Corese (command-line)
 
+The following example can be found in the ```SimpleMain``` example of the [[https://github.com/Wimmics/coreseLibTutorial]] project.
+
 The example is built by following the steps:
   1. creation of a maven project skeleton;
   2. configuration of the build of the project;

@@ -1,14 +1,22 @@
 # First Program with Corese (command-line)
-
+We be
 ## Creation of the maven Tutorial project
 
 The following line creates a basic maven project.
 
 > ```mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart```
 
+In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
+For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
+
 ## Maven Configuration
 
 ### Additions to the pom.xml
+
+In order to compile the project, the following additions are required to the file ```$TUTORIAL_ROOT/pom.xml```:
+  1. a dependency to kgengine, to add the Corese engine to the application;
+  2. the repository where this dependency can be found;
+  3. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
     
 #### Dependency Addition
 The following addition add the higher version of Corese found between 3.0 (included) and 4.0 (excluded).
@@ -108,3 +116,6 @@ public class App
     }
 }
 ```
+
+## Build the project
+

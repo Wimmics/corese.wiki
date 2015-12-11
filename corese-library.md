@@ -132,3 +132,5 @@ In ```TUTORIAL_ROOT```, run ```mvn install```.
 In ```TUTORIAL_ROOT```:
   1. download the file ```http://corese.inria.fr/data/tutorial/human1.rdf```.
   2. run ```java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar```.
+
+You should obtain the list of all the triples contained in the ```human1.rdf``` file.

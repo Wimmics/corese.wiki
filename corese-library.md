@@ -1,5 +1,11 @@
 # First Program with Corese (command-line)
-We be
+
+The example is built by following the steps:
+  1. creation of a maven project skeleton;
+  2. configuration of the build of the project;
+  3. build the application
+  4. run the application
+
 ## Creation of the maven Tutorial project
 
 The following line creates a basic maven project.
@@ -7,7 +13,7 @@ The following line creates a basic maven project.
 > ```mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart```
 
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
-For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
+For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/SimpleMain```
 
 ## Maven Configuration
 
@@ -119,3 +125,10 @@ public class App
 
 ## Build the project
 
+In ```TUTORIAL_ROOT```, run ```mvn install```.
+
+## Run the project
+
+In ```TUTORIAL_ROOT```:
+  1. download the file ```http://corese.inria.fr/data/tutorial/human1.rdf```.
+  2. run ```java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar```.

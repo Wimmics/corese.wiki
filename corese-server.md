@@ -4,3 +4,11 @@ To launch corese as a server from source code:
 
     `java -jar ./kgserver/target/corese-server-*-jar-with-dependencies.jar`
 * by default, the server can be accessed at http://localhost:8080 
+
+
+
+# How to configure the server?
+
+* port number:
+
+# How to launch several instances?

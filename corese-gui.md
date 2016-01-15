@@ -58,9 +58,9 @@ The purpose of this tutorial is to give an overview of how to use the Corese con
 
 ### Prerequisite: Download the Data 
 The three following files have to be downloaded first:
-* [human1](../Tutorial/human1.rdf)
-* [human2](../Tutorial/human2.rdf)
-* [pragma](../Tutorial/pragma.ttl)
+* [human1](../wiki/Tutorial/human1.rdf)
+* [human2](../wiki/Tutorial/human2.rdf)
+* [pragma](../wiki/Tutorial/pragma.ttl)
 
 ### Load the Data in Corese:
 * In the Corese GUI, open the menu "File/Load RDFS/OWL", then choose the [human1](../Tutorial/human1.rdf) file. Repeat the operation for the [human2](../Tutorial/human2.rdf) file.

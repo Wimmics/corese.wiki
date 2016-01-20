@@ -6,7 +6,26 @@
 
 ## Launch options
 
-### Load datasets
+Parameters for the server can be obtained with the `-h` parameter:
+
+`usage: kgserver [-e] [-h] [-jks <arg>] [-l <arg>] [-lp] [-o] [-p <arg>]
+       [-pp <arg>] [-pssl <arg>] [-pwd <arg>] [-ssl] [-v]
+Once launched, the server can be managed through a web user interface,
+available at http://localhost:<PortNumber>
+ -e,--entailments        enable RDFS entailments
+ -h,--help               print this message
+ -jks,--keystore <arg>   java key store name (../keystore/xxx)
+ -l,--load <arg>         data file or directory to be loaded
+ -lp,--profile           load profile data
+ -o,--owlrl              enable OWL RL entailments
+ -p,--port <arg>         specify the server port
+ -pp,--profile <arg>     local profile
+ -pssl,--pssl <arg>      port of ssl connection
+ -pwd,--password <arg>   java key store password (key, store, trust store)
+ -ssl,--ssl              enable ssl connection ?
+ -v,--version            print the version information and exit`
+
+### Load datasets at startup
 The `-l` parameter allows to load datasets in the server at startup.
 
     java -jar target/corese-server-3.1.4-SNAPSHOT-jar-with-dependencies.jar  -l file1_path\;file2_path

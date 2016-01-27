@@ -15,10 +15,13 @@ The corese server provides several functionalities available through a REST API:
 
 ## Launch options
 
+### General purpose switches
 | switch  |meaning   |
 |---------|----------|
 | -h      | Display all the switches  |
-| -l,--load filename[;filename]     | load in the triple store the data contained by the files. 
+| -p, --port <numport> | Use the port *numport* instead of 8080 | 
+
+| -l,--load filename[;filename]     | load in the triple store the data contained by the files or the directories listed. 
 
 
 Parameters for the server can be obtained with the `-h` parameter:
@@ -26,10 +29,8 @@ Parameters for the server can be obtained with the `-h` parameter:
      -e,--entailments        enable RDFS entailments
      -h,--help               print this message
      -jks,--keystore <arg>   java key store name (../keystore/xxx)
-     -l,--load <arg>         data file or directory to be loaded
      -lp,--profile           load profile data
      -o,--owlrl              enable OWL RL entailments
-     -p,--port <arg>         specify the server port
      -pp,--profile <arg>     local profile
      -pssl,--pssl <arg>      port of ssl connection
      -pwd,--password <arg>   java key store password (key, store, trust store)

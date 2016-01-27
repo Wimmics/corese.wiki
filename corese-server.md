@@ -23,7 +23,8 @@ The corese server provides several functionalities available through a REST API:
 | -p, --port <numport> | Use the port *numport* instead of 8080 | 
 
 ### Triple Store Management
-
+| switch  |meaning   |
+|---------|----------|
 | -l,--load filename[;filename]     | load in the triple store the data contained by the files or the directories listed. |
 
 

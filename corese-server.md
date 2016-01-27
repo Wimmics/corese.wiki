@@ -15,18 +15,13 @@ The corese server provides several functionalities available through a REST API:
 
 ## Launch options
 
-| parameter  |meaning   |
-|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| switch  |meaning   |
+|---------|----------|
+| -h      | Display all the switches  |
+|=========|==========|
+
 Parameters for the server can be obtained with the `-h` parameter:
 
-    $ java -jar target/corese-server-3.1.4-SNAPSHOT-jar-with-dependencies.jar  -h
-    usage: kgserver [-e] [-h] [-jks <arg>] [-l <arg>] [-lp] [-o] [-p <arg>]
-           [-pp <arg>] [-pssl <arg>] [-pwd <arg>] [-ssl] [-v]
-    Once launched, the server can be managed through a web user interface,
-    available at http://localhost:<PortNumber>
      -e,--entailments        enable RDFS entailments
      -h,--help               print this message
      -jks,--keystore <arg>   java key store name (../keystore/xxx)

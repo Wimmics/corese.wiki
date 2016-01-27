@@ -15,8 +15,8 @@ The corese server provides several functionalities available through a REST API:
 
 ## Launch options
 
-|   |   |   |   |   |
-|---|---|---|---|---|
+| parameter  |meaning   |
+|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |

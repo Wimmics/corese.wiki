@@ -1,3 +1,12 @@
+# What is the Corese server?
+
+The corese server provides several functionalities available through a REST API:
+* a SPARQL endpoint ;
+* a STTL endpoint ;
+* a SPIN endpoint ;
+* a distributed query processor (DQP);
+* a Linked Data Platform 1.0 server.
+
 # How to launch corese as a server from source code:
 * [[install|corese-install]] and [[compile|corese-build]] the code.
 * launch the server:
@@ -6,6 +15,11 @@
 
 ## Launch options
 
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 Parameters for the server can be obtained with the `-h` parameter:
 
     $ java -jar target/corese-server-3.1.4-SNAPSHOT-jar-with-dependencies.jar  -h

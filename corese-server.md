@@ -15,13 +15,16 @@ The corese server provides several functionalities available through a REST API:
 
 ## Launch options
 
-### General purpose switches
+### General Purpose Switches
+
 | switch  |meaning   |
 |---------|----------|
 | -h      | Display all the switches  |
 | -p, --port <numport> | Use the port *numport* instead of 8080 | 
 
-| -l,--load filename[;filename]     | load in the triple store the data contained by the files or the directories listed. 
+### Triple Store Management
+
+| -l,--load filename[;filename]     | load in the triple store the data contained by the files or the directories listed. |
 
 
 Parameters for the server can be obtained with the `-h` parameter:

@@ -18,7 +18,9 @@ The corese server provides several functionalities available through a REST API:
 | switch  |meaning   |
 |---------|----------|
 | -h      | Display all the switches  |
-|=========|==========|
+|---------|----------|
+| -l,--load filename[;filename]     | load in the triple store the data contained by the files. 
+
 
 Parameters for the server can be obtained with the `-h` parameter:
 

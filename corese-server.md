@@ -21,25 +21,34 @@ The corese server provides several functionalities available through a REST API:
 |---------|----------|
 | -h      | Display all the switches  |
 | -p, --port <numport> | Use the port *numport* instead of 8080 | 
+| -v,--version | Print the version information and exit. |
+| -lp,--profile       | load profile data |
+| -pp,--profile <arg> | local profile |
+
 
 ### Triple Store Management
 | switch  |meaning   |
 |---------|----------|
 | -l,--load filename[;filename]     | load in the triple store the data contained by the files or the directories listed. |
 
+### SSL Access Management
+
+| switch  |meaning   |
+|---------|----------|
+|-ssl                    | enable ssl connection |
+|-pssl,--pssl <numport>  | port of ssl connection |
+|-jks,--keystore <arg>   | java key store name (../keystore/xxx) |
+|-pwd,--password <arg>   | java key store password (key, store, trust store) |
+
+### Entailments Activation
+
+| switch  |meaning   |
+|---------|----------|
+| -e,--entailments  | enable RDFS entailments  |
+| -o,--owlrl        | enable OWL RL entailments|
 
 Parameters for the server can be obtained with the `-h` parameter:
 
-     -e,--entailments        enable RDFS entailments
-     -h,--help               print this message
-     -jks,--keystore <arg>   java key store name (../keystore/xxx)
-     -lp,--profile           load profile data
-     -o,--owlrl              enable OWL RL entailments
-     -pp,--profile <arg>     local profile
-     -pssl,--pssl <arg>      port of ssl connection
-     -pwd,--password <arg>   java key store password (key, store, trust store)
-     -ssl,--ssl              enable ssl connection ?
-     -v,--version            print the version information and exit`
 
 ### Load datasets at startup
 The `-l` parameter allows to load datasets in the server at startup.

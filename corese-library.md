@@ -35,7 +35,7 @@ The following addition search for the module kgengine version 3.2.0 on the maven
     <dependencies>
         <dependency>
             <groupId>fr.inria.wimmics</groupId>
-            <artifactId>kgengine</artifactId>
+            <artifactId>kgtool</artifactId>
             <version>3.2.0</version>
         </dependency>
     </dependencies>

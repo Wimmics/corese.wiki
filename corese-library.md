@@ -27,17 +27,20 @@ In order to compile the project, the following additions are required to the fil
   3. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
     
 #### Dependency Addition
-The following addition add the higher version of Corese found between 3.0 (included) and 4.0 (excluded).
+The following addition search for the module kgengine version 3.2.0 on the maven Central repository.
 ```xml 
-<dependencies>
-    ...
-    <dependency>
-        <groupId>fr.inria.wimmics</groupId>
-        <artifactId>kgengine</artifactId>
-        <version>[3.0,4.0)</version> 
-    </dependency>
-    ...
-</dependencies>
+<?xml version="1.0" encoding="UTF-8"?>
+<project ...>
+...
+    <dependencies>
+        <dependency>
+            <groupId>fr.inria.wimmics</groupId>
+            <artifactId>kgengine</artifactId>
+            <version>3.2.0</version>
+        </dependency>
+    </dependencies>
+...
+</project>
 ```
 
 #### Repository Addition

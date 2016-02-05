@@ -161,17 +161,17 @@ Remarque : le serveur OSSRH utilisé pour le déploiement des versions snapshots
     * demander à être ajouté aux dépôts fr.inria.wimmics et fr.com.hp.hpl
         * soit en ajoutant un commentaire aux tickets https://issues.sonatype.org/browse/OSSRH-20333 et https://issues.sonatype.org/browse/OSSRH-20364 afin d'être ajouté ;
         * ou en créant un nouveau ticket sur https://issues.sonatype.org/secure/CreateIssue!default.jspa 
-* installation de GnuPG, création d'une clé et diffusion de la clé publique : http://central.sonatype.org/pages/working-with-pgp-signatures.html
-* installation de GnuPG : cf. https://www.gnupg.org/download/ ou regarder avec un gestionnaire de paquet sur la machine utilisée. gpg ou gpg2 doivent être installés
-[gpg|gpg2] --gen-key # génération de la clé
-[gpg|gpg2] --list-keys # pour vérifier que la clé publique est bien présente.
-[gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <id de la clé **publique** à diffuser>
+        * installation de GnuPG, création d'une clé et diffusion de la clé publique : http://central.sonatype.org/pages/working-with-pgp-signatures.html
+            * installation de GnuPG : cf. https://www.gnupg.org/download/ ou regarder avec un gestionnaire de paquet sur la machine utilisée. gpg ou gpg2 doivent être installés
+            * [gpg|gpg2] --gen-key # génération de la clé
+            * [gpg|gpg2] --list-keys # pour vérifier que la clé publique est bien présente.
+            * [gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <id de la clé **publique** à diffuser>
 * Déploiement
 mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true  
 # il faut attendre environ 10 minutes pour que le déploiement soit effectué.
-En cas de problème :
-les logs de mvn sont souvent assez bien documentés, mais il sont très longs et verbeux ;
-si le problème vient de la validation sur le site de confiance, il peut être plus facile de trouver la cause de l'échec en https://oss.sonatype.org/#stagingProfiles : 
+* En cas de problème :
+    * les logs de mvn sont souvent assez bien documentés, mais il sont très longs et verbeux ;
+    * si le problème vient de la validation sur le site de confiance, il peut être plus facile de trouver la cause de l'échec en https://oss.sonatype.org/#stagingProfiles : 
  
 
 Références :

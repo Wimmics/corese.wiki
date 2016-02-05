@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [General Organisation](#general-organisation)
-- [How to Make a New Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
+- [How to Make a New Internal Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
   - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
     - [Update the Version Number in the pom.xml](#update-the-version-number-in-the-pomxml)
     - [Command Line](#command-line)
@@ -27,8 +27,9 @@
   1. tagged
   2. branched if some bug-correction is required for the delivered version.
 
-# How to Make a New Delivery (i.e. tagging and branching)
+# How to Make a New Internal Delivery (i.e. tagging and branching)
 
+Note: this part applies for deliveries internal to the development team. They do not cover (even if they are strongly related to) the [delivery of the artefacts on Maven Central](. 
 
 In the following, `${CORESE_ROOT}` is the root directory of the Corese source code.
 
@@ -142,3 +143,7 @@ The .jar (aka the artefacts) can be deployed to a maven server:
 * Set "Goals" to "deploy" and add "-Dmaven.test.skip=true" as a property.
 
 ![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven2.png)
+
+# Delivery on Maven Central
+## Requirements
+* 

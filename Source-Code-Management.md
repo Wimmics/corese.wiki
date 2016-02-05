@@ -144,6 +144,38 @@ The .jar (aka the artefacts) can be deployed to a maven server:
 
 ![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven2.png)
 
-# Delivery on Maven Central
-## Requirements
-* 
+# Maven Central Deployment
+
+## Summary
+
+Le but est de déployer des "artéfacts" du projet sur des serveurs accessibles librement. chaque module du projet est déployé sous la forme de trois jars (binaires, sources, javadoc) qui sont tous trois signés. Selon le numéro de version attribué au module, deux cas sont possibles pour le déploiement :
+* si le numéro de version se termine par "-SNAPSHOT", pour une version de travail, le déploiement s'effectue sur le serveur "sonatype",
+* sinon la version est considérée comme stable, et le déploiement s'effectue d'abord sur le serveur "sonatype", où une validation est effectuée (vérification des méta-données du projet, que tous les jars sont bien présents et signés, etc.). Si cette validation réussit, les artéfacts sont copiés sur Central environ 10 minutes après.
+ 
+Remarque : le serveur OSSRH utilisé pour le déploiement des versions snapshots et pour la validation des releases et un "serveur de confiance". Un autre pourrait être utilisé. Ce serveur est souvent appelé également Sonatype.
+
+## Prerequisites
+
+* De la liste donnée en http://central.sonatype.org/pages/requirements.html, seule la clé GPG/PGP doit être configurée individuellement. Les autres paramètres sont normalement déjà configurés pour les plugins de création des jars contenant les sources, le javadoc et celui générant les signatures.
+    * Créer son compte JIRA sur OSSRH à https://issues.sonatype.org/secure/Signup!default.jspa .
+    * demander à être ajouté aux dépôts fr.inria.wimmics et fr.com.hp.hpl
+        * soit en ajoutant un commentaire aux tickets https://issues.sonatype.org/browse/OSSRH-20333 et https://issues.sonatype.org/browse/OSSRH-20364 afin d'être ajouté ;
+        * ou en créant un nouveau ticket sur https://issues.sonatype.org/secure/CreateIssue!default.jspa 
+* installation de GnuPG, création d'une clé et diffusion de la clé publique : http://central.sonatype.org/pages/working-with-pgp-signatures.html
+* installation de GnuPG : cf. https://www.gnupg.org/download/ ou regarder avec un gestionnaire de paquet sur la machine utilisée. gpg ou gpg2 doivent être installés
+[gpg|gpg2] --gen-key # génération de la clé
+[gpg|gpg2] --list-keys # pour vérifier que la clé publique est bien présente.
+[gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <id de la clé **publique** à diffuser>
+* Déploiement
+mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true  
+# il faut attendre environ 10 minutes pour que le déploiement soit effectué.
+En cas de problème :
+les logs de mvn sont souvent assez bien documentés, mais il sont très longs et verbeux ;
+si le problème vient de la validation sur le site de confiance, il peut être plus facile de trouver la cause de l'échec en https://oss.sonatype.org/#stagingProfiles : 
+ 
+
+Références :
+
+http://central.sonatype.org/pages/requirements.html : liste des prérequis et comment les remplir.
+
+http://central.sonatype.org/pages/apache-maven.html

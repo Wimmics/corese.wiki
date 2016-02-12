@@ -176,7 +176,6 @@ From the documentation at http://central.sonatype.org/pages/requirements.html, o
       Troubleshooting:
       Mvn logs are usually self-explanatory, even if sometimes long and verbose.
       Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .
- 
 
 References :
 

@@ -14,9 +14,6 @@
   - [Create a Maintenance Branch](#create-a-maintenance-branch)
     - [Command Line](#command-line-2)
     - [Netbeans](#netbeans-1)
-  - [Maven Deployment](#maven-deployment)
-    - [Command Line](#command-line-3)
-    - [Netbeans](#netbeans-2)
 - [Maven Central Deployment](#maven-central-deployment)
   - [Summary](#summary)
   - [Prerequisites](#prerequisites)
@@ -126,26 +123,6 @@ Enter:
 2. create a branch tracking the modifications that will be made to this tagged version.   
    Note that if you plan no modification of the tagged version, it is not necessary to create a new branch. Just be conscious that the local repository will be in "detached" branch, requiring to be careful if finally modifications are made. 
 
-## Maven Deployment
-
-The .jar (aka the artefacts) can be deployed to a maven server:
-* the i3s-public public server if the version is x.y.z;
-* the i3s-snapshots private server if the version is x.y.z-SNAPSHOT
-
-### Command Line
-`cd {CORESE_ROOT} && mvn deploy -Dmaven.test.skip=true`
-
-### Netbeans 
-
-* Right-click on the project in the Projects panel;
-* Select the `Custom/Goals...` entry;
-
-![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven1.png)
-
-* Set "Goals" to "deploy" and add "-Dmaven.test.skip=true" as a property.
-
-![Custom/Goals Menu](https://github.com/Wimmics/corese/wiki/deployMaven2.png)
-
 # Maven Central Deployment
 
 ## Summary
@@ -171,10 +148,15 @@ Note: the OSSRH server used for the deployment is a "trusted server". Another on
           [gpg|gpg2] --list-keys # check that the key is actually seen by gpg.
           [gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <**public** key id to broadcast>
     * Deployment
+ 
       mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true  
+
       # the deployment requires around 10 minutes before being fully effective on Central.
+
       Troubleshooting:
+
       Mvn logs are usually self-explanatory, even if sometimes long and verbose.
+
       Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .
 
 References :

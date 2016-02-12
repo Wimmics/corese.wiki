@@ -3,12 +3,11 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [General Organisation](#general-organisation)
-- [How to Make a New Internal Delivery (i.e. tagging and branching)](#how-to-make-a-new-delivery-ie-tagging-and-branching)
+- [How to Make a New Internal Delivery (i.e. tagging and branching)](#how-to-make-a-new-internal-delivery-ie-tagging-and-branching)
   - [Check that All the Code is Committed](#check-that-all-the-code-is-committed)
     - [Update the Version Number in the pom.xml](#update-the-version-number-in-the-pomxml)
     - [Command Line](#command-line)
     - [Using Netbeans](#using-netbeans)
-  - [Create an Annotated Tag](#create-an-annotated-tag)
     - [Command Line](#command-line-1)
     - [Netbeans](#netbeans)
   - [Checkout a Tagged Version](#checkout-a-tagged-version)
@@ -18,6 +17,9 @@
   - [Maven Deployment](#maven-deployment)
     - [Command Line](#command-line-3)
     - [Netbeans](#netbeans-2)
+- [Maven Central Deployment](#maven-central-deployment)
+  - [Summary](#summary)
+  - [Prerequisites](#prerequisites)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -148,34 +150,36 @@ The .jar (aka the artefacts) can be deployed to a maven server:
 
 ## Summary
 
-Le but est de déployer des "artéfacts" du projet sur des serveurs accessibles librement. chaque module du projet est déployé sous la forme de trois jars (binaires, sources, javadoc) qui sont tous trois signés. Selon le numéro de version attribué au module, deux cas sont possibles pour le déploiement :
-* si le numéro de version se termine par "-SNAPSHOT", pour une version de travail, le déploiement s'effectue sur le serveur "sonatype",
-* sinon la version est considérée comme stable, et le déploiement s'effectue d'abord sur le serveur "sonatype", où une validation est effectuée (vérification des méta-données du projet, que tous les jars sont bien présents et signés, etc.). Si cette validation réussit, les artéfacts sont copiés sur Central environ 10 minutes après.
+The purpose of this section is to explain how to export "artefacts" of the project, so they can be easily downloaded and used. Each Corese module is distributed through 3 jars binaries, sources and javadoc), all being signed. The deploimenet made by maven depends on the version number given to the project:
+* if the version number ends with "-SNAPSHOT", for a work-in-progress version, the deployment will be done only at https://oss.sonatype.org/content/repositories/snapshots/
+* otherwise, the version is considered as being a stable version, and the deployment is made in two steps:
+    * a validation step on the sonatype server, where the packages are checked against various criteria (metadata, that all required jars are present and signed, etc.);
+    * if the validation step succeeds, the artefacts are uploaded to Maven Central after 10 minutes.
  
-Remarque : le serveur OSSRH utilisé pour le déploiement des versions snapshots et pour la validation des releases et un "serveur de confiance". Un autre pourrait être utilisé. Ce serveur est souvent appelé également Sonatype.
+Note: the OSSRH server used for the deployment is a "trusted server". Another one could be used (maybe the one on Nyxe, once updated, could do the job).
 
 ## Prerequisites
 
-* De la liste donnée en http://central.sonatype.org/pages/requirements.html, seule la clé GPG/PGP doit être configurée individuellement. Les autres paramètres sont normalement déjà configurés pour les plugins de création des jars contenant les sources, le javadoc et celui générant les signatures.
-    * Créer son compte JIRA sur OSSRH à https://issues.sonatype.org/secure/Signup!default.jspa .
-    * demander à être ajouté aux dépôts fr.inria.wimmics et fr.com.hp.hpl
-        * soit en ajoutant un commentaire aux tickets https://issues.sonatype.org/browse/OSSRH-20333 et https://issues.sonatype.org/browse/OSSRH-20364 afin d'être ajouté ;
-        * ou en créant un nouveau ticket sur https://issues.sonatype.org/secure/CreateIssue!default.jspa 
-* installation de GnuPG, création d'une clé et diffusion de la clé publique : http://central.sonatype.org/pages/working-with-pgp-signatures.html
-* installation de GnuPG : cf. https://www.gnupg.org/download/ ou regarder avec un gestionnaire de paquet sur la machine utilisée. gpg ou gpg2 doivent être installés
-[gpg|gpg2] --gen-key # génération de la clé
-[gpg|gpg2] --list-keys # pour vérifier que la clé publique est bien présente.
-[gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <id de la clé **publique** à diffuser>
-* Déploiement
-mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true  
-# il faut attendre environ 10 minutes pour que le déploiement soit effectué.
-En cas de problème :
-les logs de mvn sont souvent assez bien documentés, mais il sont très longs et verbeux ;
-si le problème vient de la validation sur le site de confiance, il peut être plus facile de trouver la cause de l'échec en https://oss.sonatype.org/#stagingProfiles : 
+From the documentation at http://central.sonatype.org/pages/requirements.html, only the GPG/PGP key has to be set up individually. The other requirements should already be setup in the Corese project.
+    * Create a JIRA account on OSSRH, https://issues.sonatype.org/secure/Signup!default.jspa .
+    * ask to be added as a new maintainer to the repositories fr.inria.wimmics et fr.com.hp.hpl
+        * either adding a comment to the tickets https://issues.sonatype.org/browse/OSSRH-20333 and https://issues.sonatype.org/browse/OSSRH-20364
+        * either opening a new ticket at https://issues.sonatype.org/secure/CreateIssue!default.jspa 
+    * GnuPG intallation, creation of public and private keys.  Creation of a new key and broadcast of the public key: http://central.sonatype.org/pages/working-with-pgp-signatures.html
+        * installation of GnuPG : see. https://www.gnupg.org/download/ or with the package manager on your computer. gpg or gpg2 must be installed.
+          [gpg|gpg2] --gen-key # gpg key generationn
+          [gpg|gpg2] --list-keys # check that the key is actually seen by gpg.
+          [gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <**public** key id to broadcast>
+    * Deployment
+      mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true  
+      # the deployment requires around 10 minutes before being fully effective on Central.
+      Troubleshooting:
+      Mvn logs are usually self-explanatory, even if sometimes long and verbose.
+      Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .
  
 
-Références :
+References :
 
-http://central.sonatype.org/pages/requirements.html : liste des prérequis et comment les remplir.
+http://central.sonatype.org/pages/requirements.html : prerequisites list and how to fulfill it.
 
 http://central.sonatype.org/pages/apache-maven.html

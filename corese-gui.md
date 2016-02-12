@@ -10,6 +10,7 @@
   - [Load Data](#load-data)
     - [Prerequisite: Download the Data](#prerequisite-download-the-data)
     - [Load the Data in Corese:](#load-the-data-in-corese)
+    - [Select All the Triples](#select-all-the-triples)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

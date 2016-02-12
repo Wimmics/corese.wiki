@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [First Program with Corese (command-line)](#first-program-with-corese-command-line)
+  - [Creation of the maven Tutorial project](#creation-of-the-maven-tutorial-project)
+  - [Maven Configuration](#maven-configuration)
+    - [Additions to the pom.xml](#additions-to-the-pomxml)
+      - [Repository Addition](#repository-addition)
+      - [Addition of Assembly Plugin](#addition-of-assembly-plugin)
+  - [Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java](#edit-the-file-coresetutorialsrcmainjavafrinriacoresetutorialappjava)
+  - [Build the project](#build-the-project)
+  - [Run the project](#run-the-project)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # First Program with Corese (command-line)
 
 The following example can be found in the ```SimpleMain``` example of the [[https://github.com/Wimmics/coreseLibTutorial]] project.

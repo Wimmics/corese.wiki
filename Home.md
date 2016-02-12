@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Users-related documentation](#users-related-documentation)
+- [Developers-related documentation](#developers-related-documentation)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Users-related documentation
 Corese can be used in three ways:
 * as a [[standalone application|corese-gui]]. 

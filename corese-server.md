@@ -1,3 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is the Corese server?](#what-is-the-corese-server)
+- [How to launch corese as a server from source code:](#how-to-launch-corese-as-a-server-from-source-code)
+  - [Launch options](#launch-options)
+    - [General Purpose Switches](#general-purpose-switches)
+    - [Triple Store Management](#triple-store-management)
+    - [SSL Access Management](#ssl-access-management)
+    - [Entailments Activation](#entailments-activation)
+    - [Load datasets at startup](#load-datasets-at-startup)
+  - [HTML interface](#html-interface)
+  - [SPARQL endpoint](#sparql-endpoint)
+  - [STTL endpoint](#sttl-endpoint)
+- [Functionalities of the server](#functionalities-of-the-server)
+  - [Provides a SPARQL endpoint](#provides-a-sparql-endpoint)
+- [How to configure the server?](#how-to-configure-the-server)
+- [How to launch several instances?](#how-to-launch-several-instances)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # What is the Corese server?
 
 The corese server provides several functionalities available through a REST API:

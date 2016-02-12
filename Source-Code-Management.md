@@ -62,8 +62,10 @@ Do not forget to update the file pom.xml files: the `<version>...</version>` par
 ### Command Line
 To create an annotated tag _num\_version_:
 
+```bash
 `cd ${CORESE_ROOT} && git tag -a `_num\_version_
 `git push --tags`
+```
 
 ### Netbeans
 Open the creation tag dialog box either by:
@@ -148,7 +150,7 @@ Note: the OSSRH server used for the deployment is a "trusted server". Another on
           [gpg|gpg2] --list-keys # check that the key is actually seen by gpg.
           [gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <**public** key id to broadcast>
     * Deployment  
-      ```Shell   
+      ```bash   
       mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true   
       # the deployment requires around 10 minutes before being fully effective on Central.     
       ```   

@@ -154,10 +154,10 @@ Note: the OSSRH server used for the deployment is a "trusted server". Another on
 mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true   
 # the deployment requires around 10 minutes before being fully effective on Central.     
 ```
+Troubleshooting:  
 
-      Troubleshooting:  
-      Mvn logs are usually self-explanatory, even if sometimes long and verbose.  
-      Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .  
+Mvn logs are usually self-explanatory, even if sometimes long and verbose.  
+Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .  
 
 References :
 

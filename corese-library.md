@@ -32,14 +32,14 @@ The following line creates a basic maven project.
 mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart```
 
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
-For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/SimpleMain```
+For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
 
 ## Maven Configuration
 
 ### Additions to the pom.xml
 
 In order to compile the project, the following additions are required to the file ```$TUTORIAL_ROOT/pom.xml```:
-  1. a dependency to kgengine, to add the Corese engine to the application;
+  1. a dependency to kgtool, to add the Corese engine to the application;
   2. the repository where this dependency can be found;
   3. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
     
@@ -53,26 +53,11 @@ The following addition search for the module kgengine version 3.2.0 on the maven
         <dependency>
             <groupId>fr.inria.wimmics</groupId>
             <artifactId>kgtool</artifactId>
-            <version>3.2.0</version>
+            <version>3.2.1</version>
         </dependency>
     </dependencies>
 ...
 </project>
-```
-
-#### Repository Addition
-The following lines add the i3s public repository in order to find the Corese dependencies. 
-
-```xml
-<repositories>
-...
-  <repository>
-    <id>releases</id>
-    <name>I3S Maven Releases Repository</name>
-    <url>http://nyx.unice.fr:9007/nexus/content/repositories/i3s-public</url>
-  </repository>
-...
-</repositories>
 ```
 
 #### Addition of Assembly Plugin

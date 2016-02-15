@@ -17,4 +17,3 @@ Corese can be used in three ways:
 # Developers-related documentation
 [[Source Code Management]]
 
-[[How to add a parser|corese-add-parser]]

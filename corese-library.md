@@ -140,4 +140,40 @@ In ```TUTORIAL_ROOT```:
   1. download the file ```http://corese.inria.fr/data/tutorial/human1.rdf```.
   2. run ```java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar```.
 
-You should obtain the list of all the triples contained in the ```human1.rdf``` file.
+You should obtain the list of all the triples contained in the ```human1.rdf``` file:
+
+```bash
+$ java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar
+fr.inria.edelweiss.kgtool.load.Load.load(Load.java:354) java.io.FileNotFoundException human_2007_09_11.rdf (No such file or directory)
+human_2007_09_11.rdf
+<?xml version="1.0" ?>
+<sparql xmlns='http://www.w3.org/2005/sparql-results#'>
+<head>
+<variable name='x'/>
+<variable name='y'/>
+<variable name='p'/>
+</head>
+<results>
+</results>
+</sparql>
+
+@prefix pp: <http://ns.inria.fr/edelweiss/2010/kgram/pprinter/> .
+@prefix st: <http://ns.inria.fr/sparql-template/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix cos: <http://www.inria.fr/acacia/corese#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix fp: <ftp://ftp-sop.inria.fr/wimmics/soft/pprint/> .
+@prefix dt: <http://ns.inria.fr/sparql-datatype/> .
+@prefix cs: <http://ns.inria.fr/sparql-custom/> .
+@prefix cw: <http://ns.inria.fr/edelweiss/2010/kgram/construct/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xt: <http://ns.inria.fr/sparql-extension/> .
+@prefix kg: <http://ns.inria.fr/edelweiss/2010/kgram/> .
+@prefix sp: <http://spinrdf.org/sp#> .
+@prefix us: <http://ns.inria.fr/sparql-extension/user/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rq: <http://ns.inria.fr/sparql-function/> .
+@prefix eng: <http://ns.inria.fr/edelweiss/2010/kgram/extension/> .
+```

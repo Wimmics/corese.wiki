@@ -84,3 +84,14 @@ By default, the server provides a HTML interface that can be accessed at http://
 # Web Services
 
 A documentation listing all the REST methods can be generated with [[enunciate|https://github.com/stoicflame/enunciate/wiki]], and can be found at kgserver/src/main/webapp/docs/apidocs/index.html .
+
+## SPARQL endpoint
+
+| path | methods| 
+| /sparql/update| | 
+| /sparql| | 
+| /sparql/d3||  
+| /sparql/draw||  
+| /sparql/debug| | 
+| /sparql/reset| | 
+| /sparql/load | | 

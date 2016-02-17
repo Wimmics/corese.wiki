@@ -83,7 +83,7 @@ By default, the server provides a HTML interface that can be accessed at http://
 
 # Web Services
 
-Documentation obtained with [enunciate|https://github.com/stoicflame/enunciate/wiki]
+Documentation obtained with [[enunciate|https://github.com/stoicflame/enunciate/wiki]]
 | name	| path	| methods | 	description |
 DqpRestAPI	
 /dqp/configureDatasources

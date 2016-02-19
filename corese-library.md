@@ -4,8 +4,7 @@
 
 - [First Program with Corese (command-line)](#first-program-with-corese-command-line)
   - [1. Creation of the maven Tutorial project](#1-creation-of-the-maven-tutorial-project)
-  - [2. Maven Configuration](#2-maven-configuration)
-    - [Additions to the pom.xml](#additions-to-the-pomxml)
+  - [2. Maven Dependency Configuration](#2-maven-dependency-configuration)
   - [3. Application compilation](#3-application-compilation)
     - [Application code](#application-code)
     - [Project build](#project-build)
@@ -35,9 +34,7 @@ The following line creates a basic maven project.
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
 For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
 
-## 2. Maven Configuration
-
-### Additions to the pom.xml
+## 2. Maven Dependency Configuration 
 
 In order to add the Corese engine to the application, add a dependency to kgtool to ```$TUTORIAL_ROOT/pom.xml```:
 

@@ -29,7 +29,7 @@ This example can also be found in the [[https://github.com/Wimmics/coreseLibTuto
 The following line creates a basic maven project.
 
 ```bash
-> mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
+> mvn archetype:generate -DgroupId=fr.inria.wimmics.corese.tutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
 ```
 
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
@@ -63,7 +63,7 @@ In order to add the Corese engine to the application, add a dependency to kgtool
 Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java as follows:
 
 ```java
-package fr.inria.coreseTutorial;
+package fr.inria.wimmics.corese.tutorial;
 import fr.inria.acacia.corese.exceptions.EngineException;
 import fr.inria.edelweiss.kgram.core.Mappings;
 import fr.inria.edelweiss.kgraph.core.Graph;
@@ -102,7 +102,7 @@ In ```TUTORIAL_ROOT```, run ```mvn install```.
 
 In ```TUTORIAL_ROOT```:
   1. download the file ```http://corese.inria.fr/data/tutorial/human1.rdf```.
-  2. run ```java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar```.
+  2. run ```mvn exec:java -Dexec.mainClass="fr.inria.wimmics.corese.tutorial.App"```.
 
 You should obtain the list of all the triples contained in the ```human1.rdf``` file:
 

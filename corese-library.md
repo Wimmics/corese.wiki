@@ -39,12 +39,8 @@ For example, in a Unix environment,  one could set this variable as follows: ```
 
 ### Additions to the pom.xml
 
-In order to compile the project, the following additions are required to the file ```$TUTORIAL_ROOT/pom.xml```:
-  1. a dependency to kgtool in order to add the Corese engine to the application;
-  2. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
-    
-#### Dependency Addition
-The following addition search for the module kgengine version 3.2.0 on the maven Central repository.
+In order to add the Corese engine to the application, add a dependency to kgtool to ```$TUTORIAL_ROOT/pom.xml```:
+
 ```xml 
 <?xml version="1.0" encoding="UTF-8"?>
 <project ...>
@@ -58,43 +54,6 @@ The following addition search for the module kgengine version 3.2.0 on the maven
     </dependencies>
 ...
 </project>
-```
-
-#### Addition of Assembly Plugin
-The following lines creates a jar including all dependencies at package stage. It defines also the main class that will be called by default in the jar.
-
-```xml
-<build>
-...
-    <plugins>
-        ...
-        <plugin>
-        <artifactId>maven-assembly-plugin</artifactId>
-        <version>2.6</version>
-        <configuration>
-          <descriptorRefs>
-            <descriptorRef>jar-with-dependencies</descriptorRef>
-          </descriptorRefs>
-          <archive>
-              <manifest>
-                  <mainClass>fr.inria.coreseTutorial.App</mainClass>
-              </manifest>
-          </archive>
-        </configuration>
-        <executions>
-          <execution>
-            <id>make-assembly</id> <!-- this is used for inheritance merges -->
-            <phase>package</phase> <!-- bind to the packaging phase -->
-            <goals>
-              <goal>single</goal>
-            </goals>
-          </execution>
-        </executions>
-      </plugin>
-      ...
-    </plugins>
-...
-</build>
 ```
 
 ## 3. Application compilation

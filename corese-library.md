@@ -29,7 +29,7 @@ The example is built by following the steps:
 The following line creates a basic maven project.
 
 > ```bash
-mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart```
+mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
 
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
 For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```

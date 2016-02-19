@@ -40,7 +40,7 @@ For example, in a Unix environment,  one could set this variable as follows: ```
 ### Additions to the pom.xml
 
 In order to compile the project, the following additions are required to the file ```$TUTORIAL_ROOT/pom.xml```:
-  1. a dependency to kgtool, to add the Corese engine to the application;
+  1. a dependency to kgtool, kgimport and kgdqp to add the Corese engine to the application;
   2. the repository where this dependency can be found;
   3. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
     

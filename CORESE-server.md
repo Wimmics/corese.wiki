@@ -22,7 +22,7 @@
 
 # What is the Corese server?
 
-The corese server provides several functionalities available through a REST API:
+The Corese server provides several functionalities available through a REST API:
 * a SPARQL endpoint ;
 * a STTL endpoint ;
 * a SPIN endpoint ;

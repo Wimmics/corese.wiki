@@ -3,14 +3,13 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [First Program with Corese (command-line)](#first-program-with-corese-command-line)
-  - [Creation of the maven Tutorial project](#creation-of-the-maven-tutorial-project)
-  - [Maven Configuration](#maven-configuration)
+  - [1. Creation of the maven Tutorial project](#1-creation-of-the-maven-tutorial-project)
+  - [2. Maven Configuration](#2-maven-configuration)
     - [Additions to the pom.xml](#additions-to-the-pomxml)
-      - [Repository Addition](#repository-addition)
-      - [Addition of Assembly Plugin](#addition-of-assembly-plugin)
-  - [Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java](#edit-the-file-coresetutorialsrcmainjavafrinriacoresetutorialappjava)
-  - [Build the project](#build-the-project)
-  - [Run the project](#run-the-project)
+  - [3. Application compilation](#3-application-compilation)
+    - [Application code](#application-code)
+    - [Project build](#project-build)
+  - [4. Execution](#4-execution)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -29,8 +28,9 @@ This example can also be found in the [[https://github.com/Wimmics/coreseLibTuto
 
 The following line creates a basic maven project.
 
-> ```bash
-mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
+```bash
+> mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTutorial -DarchetypeArtifactId=maven-archetype-quickstart
+```
 
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
 For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
@@ -107,9 +107,14 @@ In ```TUTORIAL_ROOT```:
 You should obtain the list of all the triples contained in the ```human1.rdf``` file:
 
 ```bash
-$ java -jar target/coreseTutorial-1.0-SNAPSHOT-jar-with-dependencies.jar
-fr.inria.edelweiss.kgtool.load.Load.load(Load.java:354) java.io.FileNotFoundException human_2007_09_11.rdf (No such file or directory)
-human_2007_09_11.rdf
+$ mvn exec:java -Dexec.mainClass="fr.inria.wimmics.corese.tutorial.App"
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building Corese Library Tutorial 1.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] --- exec-maven-plugin:1.4.0:java (default-cli) @ corese-library-tutorial ---
 <?xml version="1.0" ?>
 <sparql xmlns='http://www.w3.org/2005/sparql-results#'>
 <head>
@@ -118,26 +123,65 @@ human_2007_09_11.rdf
 <variable name='p'/>
 </head>
 <results>
+<result>
+<binding name='x'><uri>http://www.inria.fr/2015/humans-instances#John</uri></binding>
+<binding name='y'><literal datatype='http://www.w3.org/2001/XMLSchema#integer'>37</literal></binding>
+<binding name='p'><uri>http://www.inria.fr/2015/humans#age</uri></binding>
+</result>
+
+...
+
+<result>
+<binding name='x'><uri>http://www.inria.fr/2015/humans-instances#Jennifer</uri></binding>
+<binding name='y'><uri>http://www.inria.fr/2015/humans#Woman</uri></binding>
+<binding name='p'><uri>http://www.w3.org/1999/02/22-rdf-syntax-ns#type</uri></binding>
+</result>
 </results>
 </sparql>
 
-@prefix pp: <http://ns.inria.fr/edelweiss/2010/kgram/pprinter/> .
-@prefix st: <http://ns.inria.fr/sparql-template/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix cos: <http://www.inria.fr/acacia/corese#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix fp: <ftp://ftp-sop.inria.fr/wimmics/soft/pprint/> .
-@prefix dt: <http://ns.inria.fr/sparql-datatype/> .
-@prefix cs: <http://ns.inria.fr/sparql-custom/> .
-@prefix cw: <http://ns.inria.fr/edelweiss/2010/kgram/construct/> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix xml: <http://www.w3.org/XML/1998/namespace> .
-@prefix xt: <http://ns.inria.fr/sparql-extension/> .
-@prefix kg: <http://ns.inria.fr/edelweiss/2010/kgram/> .
-@prefix sp: <http://spinrdf.org/sp#> .
-@prefix us: <http://ns.inria.fr/sparql-extension/user/> .
-@prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix rq: <http://ns.inria.fr/sparql-function/> .
+@prefix dt: <http://ns.inria.fr/sparql-datatype/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix sp: <http://spinrdf.org/sp#> .
+@prefix cos: <http://www.inria.fr/acacia/corese#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix us: <http://ns.inria.fr/sparql-extension/user/> .
+@prefix cw: <http://ns.inria.fr/edelweiss/2010/kgram/construct/> .
+@prefix xt: <http://ns.inria.fr/sparql-extension/> .
+@prefix cs: <http://ns.inria.fr/sparql-custom/> .
+@prefix ns1: <http://www.inria.fr/2015/humans#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix kg: <http://ns.inria.fr/edelweiss/2010/kgram/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix eng: <http://ns.inria.fr/edelweiss/2010/kgram/extension/> .
+@prefix st: <http://ns.inria.fr/sparql-template/> .
+@prefix pp: <http://ns.inria.fr/edelweiss/2010/kgram/pprinter/> .
+@prefix fp: <ftp://ftp-sop.inria.fr/wimmics/soft/pprint/> .
+
+<http://www.inria.fr/2015/humans-instances#Jack> ns1:hasChild <http://www.inria.fr/2015/humans-instances#Harry> ;
+ns1:hasFriend <http://www.inria.fr/2015/humans-instances#Alice> ;
+ns1:name "Jack" ;
+rdf:type ns1:Man .
+
+...
+
+<http://www.inria.fr/2015/humans-instances#David> ns1:hasFriend <http://www.inria.fr/2015/humans-instances#Gaston> ;
+ns1:name "David" ;
+rdf:type ns1:Person ;
+rdf:type ns1:Researcher .
+
+<http://www.inria.fr/2015/humans-instances#Jennifer> ns1:hasSpouse <http://www.inria.fr/2015/humans-instances#John> ;
+ns1:name "Jennifer" ;
+rdf:type ns1:Woman .
+
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 2.051 s
+[INFO] Finished at: 2016-02-19T14:50:13+01:00
+[INFO] Final Memory: 14M/156M
+[INFO] ------------------------------------------------------------------------
 ```

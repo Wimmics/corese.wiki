@@ -18,14 +18,14 @@
 
 The example is built by following these steps:
   1. creation of a maven project skeleton;
-  2. configuration of the build of the project;
-  3. build the application
-  4. run the application
+  2. configuration of the project;
+  3. Application compilation;
+  4. Execution.
 
 The following example can also be found in the [[https://github.com/Wimmics/coreseLibTutorial]] project.
 
 
-## Creation of the maven Tutorial project
+## 1. Creation of the maven Tutorial project
 
 The following line creates a basic maven project.
 
@@ -35,7 +35,7 @@ mvn archetype:generate -DgroupId=fr.inria.coreseTutorial -DartifactId=coreseTuto
 In what follows, ```$TUTORIAL_ROOT``` stands for the directory where the project skeleton has been created. 
 For example, in a Unix environment,  one could set this variable as follows: ```TUTORIAL_ROOT=$PWD/coreseTutorial```
 
-## Maven Configuration
+## 2. Maven Configuration
 
 ### Additions to the pom.xml
 
@@ -109,7 +109,11 @@ The following lines creates a jar including all dependencies at package stage. I
 </build>
 ```
 
-## Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java 
+## 3. Application compilation
+
+### Application code
+
+Edit the file coreseTutorial/src/main/java/fr/inria/coreseTutorial/App.java as follows:
 
 ```java
 package fr.inria.coreseTutorial;
@@ -142,11 +146,12 @@ public class App
 }
 ```
 
-## Build the project
+### Project build
 
 In ```TUTORIAL_ROOT```, run ```mvn install```.
 
-## Run the project
+
+## 4. Execution
 
 In ```TUTORIAL_ROOT```:
   1. download the file ```http://corese.inria.fr/data/tutorial/human1.rdf```.

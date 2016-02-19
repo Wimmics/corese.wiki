@@ -40,9 +40,8 @@ For example, in a Unix environment,  one could set this variable as follows: ```
 ### Additions to the pom.xml
 
 In order to compile the project, the following additions are required to the file ```$TUTORIAL_ROOT/pom.xml```:
-  1. a dependency to kgtool, kgimport and kgdqp to add the Corese engine to the application;
-  2. the repository where this dependency can be found;
-  3. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
+  1. a dependency to kgtool in order to add the Corese engine to the application;
+  2. a maven plugin building a jar including both the compiled application and its dependencies, in order to obtain an executable jar for the application. 
     
 #### Dependency Addition
 The following addition search for the module kgengine version 3.2.0 on the maven Central repository.
@@ -54,19 +53,8 @@ The following addition search for the module kgengine version 3.2.0 on the maven
         <dependency>
             <groupId>fr.inria.wimmics</groupId>
             <artifactId>kgtool</artifactId>
-            <version>3.2.1</version>
-        </dependency>
-        <dependency>
-            <groupId>fr.inria.wimmics</groupId>
-            <artifactId>kgimport</artifactId>
-            <version>3.2.1</version>
-        </dependency>
-        <dependency>
-            <groupId>fr.inria.wimmics</groupId>
-            <artifactId>kgdqp</artifactId>
-            <version>3.2.1</version>
-            <classifier>jar-with-dependencies</classifier>
-        </dependency>
+            <version>3.2.0</version>
+        </dependency>        
     </dependencies>
 ...
 </project>

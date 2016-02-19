@@ -56,6 +56,17 @@ The following addition search for the module kgengine version 3.2.0 on the maven
             <artifactId>kgtool</artifactId>
             <version>3.2.1</version>
         </dependency>
+        <dependency>
+            <groupId>fr.inria.wimmics</groupId>
+            <artifactId>kgimport</artifactId>
+            <version>3.2.1</version>
+        </dependency>
+        <dependency>
+            <groupId>fr.inria.wimmics</groupId>
+            <artifactId>kgdqp</artifactId>
+            <version>3.2.1</version>
+            <classifier>jar-with-dependencies</classifier>
+        </dependency>
     </dependencies>
 ...
 </project>

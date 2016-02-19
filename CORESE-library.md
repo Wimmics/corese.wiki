@@ -15,8 +15,8 @@
 # First Program with Corese (command-line)
 
 Below is an illustration of a simple application using the CORESE library to load an RDF graph and compute a SPARQL query. The example follows these steps:
-  1. creation of a maven project skeleton;
-  2. configuration of the project;
+  1. Creation of a maven project skeleton;
+  2. Configuration of the project;
   3. Application compilation;
   4. Execution.
 

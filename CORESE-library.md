@@ -42,13 +42,17 @@ In order to add the Corese engine to the application, add a dependency to kgtool
 <?xml version="1.0" encoding="UTF-8"?>
 <project ...>
 ...
-    <dependencies>
-        <dependency>
+    <dependency>
             <groupId>fr.inria.wimmics</groupId>
             <artifactId>kgtool</artifactId>
             <version>3.2.0</version>
-        </dependency>        
-    </dependencies>
+            <exclusions>
+                <exclusion>
+                    <artifactId>jws</artifactId>
+                    <groupId>edu.sussex.nlp</groupId>
+                </exclusion>
+            </exclusions>
+        </dependency>
 ...
 </project>
 ```

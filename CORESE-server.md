@@ -93,9 +93,7 @@ In this scenario, two processes are launched:
     * either using the command ```bash java -jar kgserver/target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar ``` from the corese project root;
     * or from netbeans, running the corese-server module and using the class fr.inria.edelweiss.kgramserver.webservice.EmbeddedJettyServer as main class.
   2. whatever the way the corese-server is launched, a line similar to the one below should appear:
-```bash 
-Corese/KGRAM endpoint started on http://___hostname___:__port_number___/
-```
+```bash Corese/KGRAM endpoint started on http://___hostname___:__port_number___/```
   3. launch corese-gui:
     * either launching it from command line, 
 ```bash java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar

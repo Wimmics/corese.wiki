@@ -15,8 +15,8 @@
 # First Program with Corese (command-line)
 
 Below is an illustration of a simple application using the CORESE library to load an RDF graph and compute a SPARQL query. The example follows these steps:
-  1. creation of a maven project skeleton;
-  2. configuration of the project;
+  1. Creation of a maven project skeleton;
+  2. Configuration of the project;
   3. Application compilation;
   4. Execution.
 
@@ -42,13 +42,17 @@ In order to add the Corese engine to the application, add a dependency to kgtool
 <?xml version="1.0" encoding="UTF-8"?>
 <project ...>
 ...
-    <dependencies>
-        <dependency>
+    <dependency>
             <groupId>fr.inria.wimmics</groupId>
             <artifactId>kgtool</artifactId>
             <version>3.2.0</version>
-        </dependency>        
-    </dependencies>
+            <exclusions>
+                <exclusion>
+                    <artifactId>jws</artifactId>
+                    <groupId>edu.sussex.nlp</groupId>
+                </exclusion>
+            </exclusions>
+        </dependency>
 ...
 </project>
 ```

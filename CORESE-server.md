@@ -97,7 +97,9 @@ In this scenario, two processes are launched:
   3. launch corese-gui:
     * either launching it from command line, 
 ```bash 
-  java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar```
+  java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar
+```
+
     * or from netbeans
   4. upload data to the server using the REST API:
 ```bash wget http://localhost:8080/sparql/load --post-data='remote_path=file:///Users/edemairy/Developpement/Corese-master/kgserver/src/main/resources/ng-persons-1.ttl' ```

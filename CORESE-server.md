@@ -96,7 +96,8 @@ In this scenario, two processes are launched:
 ```bash Corese/KGRAM endpoint started on http://___hostname___:__port_number___/```
   3. launch corese-gui:
     * either launching it from command line, 
-```bash java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar
+```bash 
+  java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar
 ```
     * or from netbeans
   4. upload data to the server using the REST API:

@@ -11,12 +11,17 @@
     - [Entailments Activation](#entailments-activation)
     - [Load datasets at startup](#load-datasets-at-startup)
   - [HTML interface](#html-interface)
+- [Example: connect to corese-server using the gui](#example-connect-to-corese-server-using-the-gui)
+- [Web Services](#web-services)
   - [SPARQL endpoint](#sparql-endpoint)
-  - [STTL endpoint](#sttl-endpoint)
-- [Functionalities of the server](#functionalities-of-the-server)
-  - [Provides a SPARQL endpoint](#provides-a-sparql-endpoint)
-- [How to configure the server?](#how-to-configure-the-server)
-- [How to launch several instances?](#how-to-launch-several-instances)
+    - [/sparql](#sparql)
+      - [Example of SPARQL request](#example-of-sparql-request)
+    - [/sparql/update](#sparqlupdate)
+    - [/sparql/d3](#sparqld3)
+    - [/sparql/draw](#sparqldraw)
+    - [/sparql/debug](#sparqldebug)
+    - [/sparql/reset](#sparqlreset)
+    - [/sparql/load](#sparqlload)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -81,17 +86,54 @@ Be careful to escape the ";" between several datasets.
 ## HTML interface
 By default, the server provides a HTML interface that can be accessed at http://localhost:8080 
 
+# Example: connect to corese-server using the gui
+
+In this scenario, two processes are launched:
+    1. the corese-server instance can be launched:
+        * either using the command ```bash java -jar kgserver/target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar ``` from the corese project root;
+
+        * or from netbeans, running the corese-server module and using the class fr.inria.edelweiss.kgramserver.webservice.EmbeddedJettyServer as main class.
+    2. whatever the way the corese-server is launched, a line similar to the one below should appear:
+```
+Corese/KGRAM endpoint started on http://___hostname___:__port_number___/
+```
+    3. launch corese-gui:
+        * either launching it from command line, ```bash java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar ```
+        * or from netbeans
+
+
+    4. upload data to the server using the REST API:
+```bash
+wget http://localhost:8080/sparql/load --post-data='remote_path=file:///Users/edemairy/Developpement/Corese-master/kgserver/src/main/resources/ng-persons-1.ttl'
+```
+    5. Then you can enter the following request:
+```sparql
+select * where {
+  service <http://___hostname___:___port_number___/sparql> {
+?x ?p ?y
+}
+}
+```
+       
+
+
 # Web Services
 
 A documentation listing all the REST methods can be generated with [[enunciate|https://github.com/stoicflame/enunciate/wiki]], and can be found at kgserver/src/main/webapp/docs/apidocs/index.html .
 
 ## SPARQL endpoint
 
-| path | methods| 
-| /sparql/update| | 
-| /sparql| | 
-| /sparql/d3||  
-| /sparql/draw||  
-| /sparql/debug| | 
-| /sparql/reset| | 
-| /sparql/load | | 
+###  /sparql
+
+#### Example of SPARQL request
+
+```java
+
+```
+
+###  /sparql/update
+###  /sparql/d3
+###  /sparql/draw
+###  /sparql/debug
+###  /sparql/reset
+###  /sparql/load

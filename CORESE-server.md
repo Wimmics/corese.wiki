@@ -89,24 +89,22 @@ By default, the server provides a HTML interface that can be accessed at http://
 # Example: connect to corese-server using the gui
 
 In this scenario, two processes are launched:
-    1. the corese-server instance can be launched:
-        * either using the command ```bash java -jar kgserver/target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar ``` from the corese project root;
+  1. the corese-server instance can be launched:
+    * either using the command ```bash java -jar kgserver/target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar ``` from the corese project root;
 
-        * or from netbeans, running the corese-server module and using the class fr.inria.edelweiss.kgramserver.webservice.EmbeddedJettyServer as main class.
-    2. whatever the way the corese-server is launched, a line similar to the one below should appear:
+    * or from netbeans, running the corese-server module and using the class fr.inria.edelweiss.kgramserver.webservice.EmbeddedJettyServer as main class.
+  2. whatever the way the corese-server is launched, a line similar to the one below should appear:
 ```
 Corese/KGRAM endpoint started on http://___hostname___:__port_number___/
 ```
-    3. launch corese-gui:
-        * either launching it from command line, ```bash java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar ```
-        * or from netbeans
-
-
-    4. upload data to the server using the REST API:
+  3. launch corese-gui:
+    * either launching it from command line, ```bash java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar ```
+    * or from netbeans
+  4. upload data to the server using the REST API:
 ```bash
 wget http://localhost:8080/sparql/load --post-data='remote_path=file:///Users/edemairy/Developpement/Corese-master/kgserver/src/main/resources/ng-persons-1.ttl'
 ```
-    5. Then you can enter the following request:
+  5. Then you can enter the following request:
 ```sparql
 select * where {
   service <http://___hostname___:___port_number___/sparql> {

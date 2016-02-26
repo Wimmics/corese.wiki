@@ -100,6 +100,7 @@ In this scenario, two processes are launched:
   4. upload data to the server using the REST API:
 ```bash 
 wget http://localhost:8080/sparql/load --post-data='remote_path=file:///Users/edemairy/Developpement/Corese-master/kgserver/src/main/resources/ng-persons-1.ttl' ```
+
   5. Then you can enter the following request:
 ```sparql
 select * where {

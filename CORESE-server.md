@@ -125,6 +125,22 @@ wget http://localhost:8080/sparql/load --post-data='remote_path=file://${CORESE_
 <pre>
 ./fuseki-server --file=${CORESE_ROOT}/kgserver/src/main/resources/webapp/data/tutorial/human.rdf /dataset
 </pre>
+4. launch a Corese gui
+<pre>
+java -jar kggui/target/corese-3.2.1-SNAPSHOT-jar-with-dependencies.jar
+</pre>
+5. Launch a query on three endpoints:
+<pre>
+select * where {
+   { select ?x ?p ?y where { service <http://localhost:3030/dataset> { ?x ?p ?y } } limit 100} 
+  UNION      { select ?x ?p ?y where { service <http://localhost:8080/sparql> { ?x ?p ?y } } limit 100} 
+  UNION { select ?x ?p ?y where { service <http://dbpedia.org/sparql> { ?x ?p ?y } } limit 100 } 
+}
+</pre>
+In that example: 
+  * http://localhost:3030/dataset is the endpoint of the Jena Fuseki server;
+  * http://localhost:8080/sparql is the endpoint of the Corese server;
+  * http://dbpedia.org/sparql is the endpoint for dbpedia.org.
 
 # REST API
 A documentation listing all the REST methods can be generated with [[enunciate|https://github.com/stoicflame/enunciate/wiki]], and can be found at kgserver/src/main/webapp/docs/apidocs/index.html .

@@ -86,7 +86,9 @@ Be careful to escape the ";" between several datasets.
 ## HTML interface
 By default, the server provides a HTML interface that can be accessed at http://localhost:8080 
 
-# Example: connect to corese-server using the gui
+# Examples of Usage
+
+## Connect to corese-server using the gui
 
 In this scenario, two processes are launched:
   1. the corese-server instance can be launched:
@@ -107,10 +109,22 @@ select * where {
 }
 ```
 
+## Requesting with the Corese GUI to a Corese Server and a Jena Server
 
+1. launch a corese server:
+<pre>
+java -jar target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar
+</pre>
+2. load data in the corese server:
+<pre>
+wget http://localhost:8080/sparql/load --post-data='remote_path=file://${CORESE_ROOT}/kgserver/src/main/resources/ng-persons-1.ttl'
+</pre>
+3. launch a Jena Fuseki server:
+<pre>
+./fuseki-server --file=${CORESE_ROOT}/kgserver/src/main/resources/webapp/data/tutorial/human.rdf /dataset
+</pre>
 
-# Web Services
-
+# REST API
 A documentation listing all the REST methods can be generated with [[enunciate|https://github.com/stoicflame/enunciate/wiki]], and can be found at kgserver/src/main/webapp/docs/apidocs/index.html .
 
 ## SPARQL endpoint

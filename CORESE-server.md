@@ -111,7 +111,7 @@ select * where {
 }
 ```
 
-## Requesting with the Corese GUI to a Corese Server and a Jena Server
+## Requesting with the Corese GUI to a Corese Server, a Jena Server and DBPedia
 
 1. launch a corese server:
 <pre>
@@ -121,7 +121,7 @@ java -jar target/corese-server-3.2.1-SNAPSHOT-jar-with-dependencies.jar
 <pre>
 wget http://localhost:8080/sparql/load --post-data='remote_path=file://${CORESE_ROOT}/kgserver/src/main/resources/ng-persons-1.ttl'
 </pre>
-3. launch a Jena Fuseki server:
+3. launch a Jena Fuseki server with data:
 <pre>
 ./fuseki-server --file=${CORESE_ROOT}/kgserver/src/main/resources/webapp/data/tutorial/human.rdf /dataset
 </pre>

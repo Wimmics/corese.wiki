@@ -53,4 +53,23 @@ for (String query : queries) {
 
 # REST API of Corese Server
 
-## /dqp/reset
+## /dqp/configureDatasources (POST)
+Add new SPARQL endpoints url to the federation engine. The parameter "endpointUrl" contains the endpoint to add.
+
+## /dqp/sparqlprov (GET)
+Web service for federated query processing with provenance documented results. It has the same parameters as /dqp/sparql.
+
+## /dqp/reset (POST)
+Resets the local KGRAM graph.
+
+## /dqp/sparql (GET)
+Ask for the processing of a request. The parameters are : 
+  * "query" (String): the SPARQL query;
+  * "slicing"(Integer): threshold for the size of intermediate blocks. When the mappings exceed this threshold, they are sent to the Corese Server.
+  * "tpgrouping"(Boolean): a boolean for enabling/disabling tripple patterns grouping into SERVICE clauses, false by default  
+
+## /dqp/getCost (GET)
+Get the current monitored distributed query processing cost.
+
+## /dqp/testDatasources (POST)
+Check wether a SPARQL endpoint is available. The parameter "endpointUrl" indicates the endpoint to test.

@@ -3,7 +3,7 @@ The purpose of this extension if to allow to split a SPARQL request and execute 
 
 
 # Comparison between a local request and a distributed request
-## Local request
+## Local Request
 ```java
 Collection<String> queries = ...;
 Graph graph = Graph.create();
@@ -15,3 +15,6 @@ for (String q : queries) {
   Mappings results = exec.query(q);
 }
 ```
+
+## Distributed Request
+The main difference is on the exec object, which is of QueryProcessDQP type instead of QueryProcess.

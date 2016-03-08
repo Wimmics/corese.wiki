@@ -22,7 +22,7 @@ for (String q : queries) {
 ```
 
 ## Distributed Request
-The main difference is on the exec object, which is of QueryProcessDQP type instead of QueryProcess.
+The main difference is on the exec object, which is of QueryProcessDQP type instead of QueryProcess. Then the user adds remote endpoints that should be used with the method ```addRemote```.
 ```java
 import fr.inria.acacia.corese.exceptions.EngineException;
 import fr.inria.edelweiss.kgdqp.core.Messages;

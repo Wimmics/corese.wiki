@@ -13,6 +13,8 @@ Corese can be used in three ways:
 * as a [[server|corese-server]];
 * as a [[library|corese-library]];
 
+# Advanced Usages
+* [[Distributed Query Process (DQP)|DQP]]
 
 # Developers-related documentation
 [[Source Code Management]]

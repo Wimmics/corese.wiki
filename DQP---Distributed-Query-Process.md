@@ -50,3 +50,7 @@ for (String query : queries) {
   Mappings map = execDQP.query(query);
 }
 ```
+
+# REST API of Corese Server
+
+## /dqp/reset

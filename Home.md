@@ -14,8 +14,7 @@ Corese can be used in three ways:
 * as a [[library|corese-library]];
 
 # Advanced Usages
-* [[Distributed Query Process (DQP)|DQP]]
+* [[Distributed Query Process (DQP)|DQP---Distributed-Query-Process]]
 
 # Developers-related documentation
 [[Source Code Management]]
-

@@ -33,3 +33,15 @@ public Edge addEdge(Node namedGraph, Node subject, Node predicate, Node object)
 // do it *before* graph population
 public void setSkolem(boolean isSkolem) 
 ```
+
+# How to test in a GraphListener wether a triple comes from an inference?
+In a user-class inheriting from GraphListener
+```java
+void insert(Graph g, Entity ent){
+  Node name = ent.getGraph();
+  // rule entailment 
+  name.equals(Entailment.RULE);
+  // RDFS entailment 
+  name.equals(Entailment.ENTAIL);
+}
+```

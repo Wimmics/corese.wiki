@@ -12,7 +12,7 @@ Corese can be used in three ways:
 * as a [[standalone application|corese-gui]]. 
 * as a [[server|corese-server]];
 * as a [[library|corese-library]];
-  * [[FAQ on how to code ... with Corese?|Editing Programming Corese FAQ]] 
+  * [[FAQ on how to code ... with Corese?|Programming Corese FAQ]] 
 
 # Advanced Usages
 * [[Distributed Query Process (DQP)|DQP---Distributed-Query-Process]]

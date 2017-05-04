@@ -159,5 +159,8 @@ A documentation listing all the REST methods can be generated with [[enunciate|h
 ###  /sparql/d3
 ###  /sparql/draw
 ###  /sparql/debug
-###  /sparql/reset
-###  /sparql/load
+###  /sparql/reset [POST]
+###  /sparql/load [POST] 
+Paramètres : 
+* remote_path: URL of the server used to store the data;
+* source: filename of the data to upload.

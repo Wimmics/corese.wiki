@@ -19,3 +19,4 @@ Corese can be used in three ways:
 
 # Developers-related documentation
 [[Source Code Management]]
+[[Hints on the Architecture]]

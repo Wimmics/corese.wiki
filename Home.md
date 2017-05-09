@@ -20,3 +20,4 @@ Corese can be used in three ways:
 # Developers Documentation
 * [[Source Code Management]]
 * [[Hints on the Architecture]]
+* [[Notes on the W3C tests on SPARQL]]

@@ -1,0 +1,1 @@
+* Description of the structure followed by the tests: http://w3c.github.io/rdf-tests/sparql11/

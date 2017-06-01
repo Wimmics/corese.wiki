@@ -16,6 +16,7 @@ Corese can be used in three ways:
 
 # Advanced Usages
 * [[Distributed Query Process (DQP)|DQP---Distributed-Query-Process]]
+* [[Persistency Layer (experimental)|Persistency_Layer]]
 
 # Developers Documentation
 * [[Source Code Management]]

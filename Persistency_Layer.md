@@ -5,7 +5,7 @@
 * use a graph db (currently only neo4j is supported) and change the behaviour of corese requests on the data:
 <pre>
 prefix...
-@db <db_repository_path>
+@db \<db_repository_path\>
 @test # basculer mode datatype
 @bgp # compilation bgp tinkerpop
 select...

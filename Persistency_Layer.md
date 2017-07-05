@@ -3,10 +3,10 @@
 * fr.inria.corese.tinkerpop.Factory defines a factory allowing corese to use a graph database as a triple store.
 * To define the location of the database: `-Dfr.inria.corese.tinkerpop.dbinput=_database_path_`
 * use a graph db (currently only neo4j is supported) and change the behaviour of corese requests on the data:
-<pre>
+`
 prefix...
-@db \\<db_repository_path\>
+@db <db_repository_path>
 @test # basculer mode datatype
 @bgp # compilation bgp tinkerpop
 select...
-</pre>
+`

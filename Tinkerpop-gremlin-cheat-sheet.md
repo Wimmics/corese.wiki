@@ -1,23 +1,19 @@
-# Création rapide d'un graph tinkerpop
-
+# Create a TitanDb graph
 `Graph graph = TinkerGraph.open();`
 
-# Création rapide d'un graph Titan 
-
+# Open/Create a TitanDb graph
 `graph_store = TitanFactory.open('berkeleyje:/tmp/graph')`
 
-# création d'une clé
-
+# Add a property key of type String
 `mgr.makePropertyKey("v_value").dataType(String.class).make()`
 
-# création d'un index
-
+# Create an index on a property key
 `mgr = graph_store.openManagement()
 keyV = mgr.getPropertyKey("v_value")
 mgr.buildIndex("vertices", Vertex.class).addKey(keyV).buildCompositeIndex()
 mgr.commit()
 `
-# Enregistrement/réindexation 
+# Store and reindex data 
 
 `import com.thinkaurelius.titan.graphdb.database.management.ManagementSystem
 mgr = graph_store.openManagement()
@@ -34,15 +30,15 @@ txs = graph_store.getOpenTransactions()
 
 txs.forEach( a -> a.commit() )
 `
-# ajout d'un noeud
+# Add a vertex
 `
 v1 = graph_store.addVertex(T.label, "Type1", "v_value", sb.toString())`
 
-# Utilisation de la console gremlin
+# Use the gremlin console
 
-`~/Developpement/apache-tinkerpop-gremlin-console-3.2.4/bin/gremlin.sh
+`$ ~/Developpement/apache-tinkerpop-gremlin-console-3.2.4/bin/gremlin.sh
 
-> path="/Users/edemairy/Developpement/corese/persistency-tools/coresedb-benchmark/btc-2010-chunk-000.nq.gz_10000000_db"
+> path="path_to_db_root"
 > g = Neo4jGraph.open(path)
 > 
 `

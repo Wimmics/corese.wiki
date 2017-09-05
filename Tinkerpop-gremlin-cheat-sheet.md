@@ -28,7 +28,7 @@ mgr.updateIndex(mgr.getGraphIndex("vertices"), SchemaAction.REINDEX).get()
 # list open transactions
 
 `graph.getOpenTransactions()
-commit opened transactions
+commit opened transactions`
 
 txs = graph_store.getOpenTransactions()
 

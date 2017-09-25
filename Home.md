@@ -4,7 +4,7 @@
 
 - [Users-related documentation](#users-related-documentation)
 - [Developers-related documentation](#developers-related-documentation)
-- [[FAQ]]
+- [[FAQ(for users and developers)|FAQ]]
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Users-related documentation
@@ -12,7 +12,6 @@ Corese can be used in three ways:
 * as a [[standalone application|corese-gui]]. 
 * as a [[server|corese-server]];
 * as a [[library|corese-library]];
-  * [[FAQ on how to code ... with Corese?|Programming Corese FAQ]] 
 
 # Advanced Usages
 * [[Distributed Query Process (DQP)|DQP---Distributed-Query-Process]]

@@ -1,4 +1,20 @@
-# How to populate a Graph?
+# SPARQL
+## How to obtain only infered triples ?
+```sparql
+rdfs entailment :
+
+select *
+from kg:entailment
+where { ?x ?p ?y }
+
+inference rules entailment:
+
+select *
+from kg:rule
+where { ?x ?p ?y }
+```
+# Development
+## How to populate a Graph?
 Use the following extract of the API of the Graph class:
 ```java
 class Graph 
@@ -34,7 +50,7 @@ public Edge addEdge(Node namedGraph, Node subject, Node predicate, Node object)
 public void setSkolem(boolean isSkolem) 
 ```
 
-# How to test in a GraphListener wether a triple comes from an inference?
+## How to test in a GraphListener wether a triple comes from an inference?
 In a user-class inheriting from GraphListener
 ```java
 void insert(Graph g, Entity ent){

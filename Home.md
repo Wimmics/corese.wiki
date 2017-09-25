@@ -4,7 +4,7 @@
 
 - [Users-related documentation](#users-related-documentation)
 - [Developers-related documentation](#developers-related-documentation)
-- [FAQ]
+- [[FAQ]]
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Users-related documentation

@@ -1,14 +1,21 @@
 # SPARQL
-## How to obtain only infered triples ?
+## How to obtain infered triples ?
+* Get all the inferred triples 
 ```sparql
-rdfs entailment :
-
 select *
 from kg:entailment
 where { ?x ?p ?y }
-
-inference rules entailment:
-
+```
+* Get only the inferred triples
+```
+select * 
+where { 
+graph kg:entailment { ?x ?p ?y } 
+filter not exists { graph ?g { ?x ?p ?y } filter (?g != kg:entailment) } 
+} 
+```
+* get rule entailment
+```
 select *
 from kg:rule
 where { ?x ?p ?y }

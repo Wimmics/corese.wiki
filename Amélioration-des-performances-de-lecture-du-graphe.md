@@ -1,8 +1,8 @@
-# Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 nulldriver (uniquement le parsing, pas de génération de bd)
+### Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 nulldriver (uniquement le parsing, pas de génération de bd)
 
+À peu près 20 minutes pour 26 millions d'arcs.
 
-
-# Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 neo4j (uniquement le parsing, pas de génération de bd)
+### Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 neo4j (uniquement le parsing, pas de génération de bd)
 Modifications effectuées sur la branche `feature/demo_adt`.
 
 * tag `f9b34b293587e3c89d7ff44dbcc16fcdb38ebfb7`
@@ -22,6 +22,22 @@ Modifications effectuées sur la branche `feature/demo_adt`.
     * addVertex : 15,9% 
     * addEdge : 7,9%
 * tag `d0538d9978927a295fbe4565a836d2db8e05a3c1`
+  * temps total : 441 576 ms
+  * temps ...Neo4jDriver.createRelationShip : 354 759 ms (80,1%)
+    * temps ...GdbDriver.createOrGetNode : 272 675 ms (51,9%)
+      * getNode : 38,2%
+    * temps hasNext : 0% (normal, il n'existe plus)
+    * addVertex : 18,3% 
+    * addEdge : 9,4%
+* tag `c64a3300ed8c25f8ff72e85555153b53f38530bb`
+  * temps total : 260 371 ms
+  * temps ...Neo4jDriver.createRelationShip : 180 200 ms (69,2%)
+    * temps ...GdbDriver.createOrGetNode : 106 160 ms (40,8%)
+      * getNode : 25,1 %
+    * addVertex : 18,3 % 
+    * addEdge : 9,6 %
+
+* tag ``
   * temps total : 441 576 ms
   * temps ...Neo4jDriver.createRelationShip : 354 759 ms (80,1%)
     * temps ...GdbDriver.createOrGetNode : 272 675 ms (51,9%)

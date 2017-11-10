@@ -1,3 +1,8 @@
+# Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 nulldriver (uniquement le parsing, pas de génération de bd)
+
+
+
+# Temps de lecture avec /Users/edemairy/Developpement/RequetesOlivier/dbpedia/dbpedia.ttl:50000 /Users/edemairy/tmp/v2 neo4j (uniquement le parsing, pas de génération de bd)
 Modifications effectuées sur la branche `feature/demo_adt`.
 
 * tag `f9b34b293587e3c89d7ff44dbcc16fcdb38ebfb7`

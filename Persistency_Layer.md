@@ -17,3 +17,5 @@ select...
 [[Tinkerpop gremlin cheat sheet]]
 
 [[Description du mapping avec neo4j (french)]]
+
+[[Amélioration des performances de lecture du graphe]]

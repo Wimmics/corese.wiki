@@ -8,7 +8,7 @@ Modifications effectuées sur la branche `feature/demo_adt`.
     * temps hasNext : 16,5%
     * addVertex : 14,8% 
     * addEdge : 7,6%
-* tag `d0538d9978927a295fbe4565a836d2db8e05a3c1`
+* tag `f9...` + 2 lignes déplacées dans createRelationship
   * temps total : 652 974 ms
   * temps ...Neo4jDriver.createRelationShip : 569 468 ms (87,2%)
     * temps ...GdbDriver.createOrGetNode : 272 675 ms (42,3%)
@@ -16,3 +16,11 @@ Modifications effectuées sur la branche `feature/demo_adt`.
     * temps hasNext : 17,7%
     * addVertex : 15,9% 
     * addEdge : 7,9%
+* tag `d0538d9978927a295fbe4565a836d2db8e05a3c1`
+  * temps total : 441 576 ms
+  * temps ...Neo4jDriver.createRelationShip : 354 759 ms (80,1%)
+    * temps ...GdbDriver.createOrGetNode : 272 675 ms (51,9%)
+      * getNode : 38,2%
+    * temps hasNext : 0% (normal, il n'existe plus)
+    * addVertex : 18,3% 
+    * addEdge : 9,4%

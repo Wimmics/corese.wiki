@@ -8,4 +8,11 @@ Modifications effectuées sur la branche `feature/demo_adt`.
     * temps hasNext : 16,5%
     * addVertex : 14,8% 
     * addEdge : 7,6%
-
+* tag `d0538d9978927a295fbe4565a836d2db8e05a3c1`
+  * temps total : 652 974 ms
+  * temps ...Neo4jDriver.createRelationShip : 569 468 ms (87,2%)
+    * temps ...GdbDriver.createOrGetNode : 272 675 ms (42,3%)
+      * getNode : 30,3%
+    * temps hasNext : 17,7%
+    * addVertex : 15,9% 
+    * addEdge : 7,9%

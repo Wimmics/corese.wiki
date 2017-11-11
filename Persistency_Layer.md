@@ -18,6 +18,6 @@ select...
 
 [[Description du mapping avec neo4j (french)]]
 
-[[Amélioration des performances de lecture du graphe (novembre 2017)]]
+[[Amélioration des performances de lecture du graphe]]
 
 [[Évaluation des performances (novembre 2017)]]

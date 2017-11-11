@@ -37,11 +37,11 @@ Modifications effectuées sur la branche `feature/demo_adt`.
     * addVertex : 18,3 % 
     * addEdge : 9,6 %
 
-* tag ``
-  * temps total : 441 576 ms
-  * temps ...Neo4jDriver.createRelationShip : 354 759 ms (80,1%)
-    * temps ...GdbDriver.createOrGetNode : 272 675 ms (51,9%)
-      * getNode : 38,2%
-    * temps hasNext : 0% (normal, il n'existe plus)
-    * addVertex : 18,3% 
-    * addEdge : 9,4%
+* tag `84ea4532808c91140edeb540b1a65ca7609e00d5`
+  * temps total : 225 028 ms
+  * temps ...Neo4jDriver.createRelationShip : 153 798 ms (68,3 %)
+    * temps ...GdbDriver.createOrGetNode : 73 996 ms (32,9%)
+      * getNode : passé à 0,8 %
+    * addVertex : 22,9% 
+    * addEdge : 12%
+   * Remarque : les temps semblent maintenant cohérents avec la fonctionnalité utilisée (créer un graphe, et effectivement les activités les plus coûteuses sont addEdge, addVertex et commit). Comme voie d'amélioration possible, il reste le propriétés : on voit createOrGetNode::property = 17,2 % et addVertex::attachProperties = 14,1 %.

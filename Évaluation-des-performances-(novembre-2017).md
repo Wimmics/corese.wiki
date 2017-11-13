@@ -38,4 +38,50 @@ neo4j> match (n:rdf_edge {p_value: "http://www.w3.org/2000/01/rdf-schema#label"}
 1 row available after 1867 ms, consumed after another 0 ms
 ```
 
-# 
+## Utilisation du driver java (cypher)
+
+```java
+public class Main implements AutoCloseable {
+
+	private final Driver driver;
+
+	public Main(String uri, String user, String password) {
+		driver = GraphDatabase.driver(uri, AuthTokens.basic(user, password));
+	}
+
+	@Override
+	public void close() throws Exception {
+		driver.close();
+	}
+
+	public void search() {
+		try (Session session = driver.session()) {
+			String result = session.readTransaction(new TransactionWork<String>() {
+				@Override
+				public String execute(Transaction tx) {
+					StatementResult result = tx.run("match (n:rdf_edge {p_value: \"http://www.w3.org/2000/01/rdf-schema#label\"}) using index n:rdf_edge(p_value) return count(n)");
+//					long count = 0;
+//					while (result.hasNext()) {
+//						count++;
+//						result.next();
+//					}
+//					return Long.toString(count);//single().get(0).asString();)
+					return result.next().toString();
+//					return result.single().get(0).toString();
+				}
+			});
+			System.out.println(result);
+		}
+	}
+
+	public static void main(String... args) throws Exception {
+		try (Main greeter = new Main("bolt://localhost:7687", "neo4j", "4cG-KkD-F3A-y9F")) {
+			long s = System.nanoTime();
+			greeter.search();
+			long e = System.nanoTime();
+			System.out.println((e-s)/1_000_000_000.);
+		}
+	}
+} 
+```
+Temps d'exécution du comptage : 20s.

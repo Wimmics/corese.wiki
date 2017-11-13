@@ -84,4 +84,11 @@ public class Main implements AutoCloseable {
 	}
 } 
 ```
+
+### requête match (n:rdf_edge {p_value: \"http://www.w3.org/2000/01/rdf-schema#label\"}) using index n:rdf_edge(p_value) return count(n)
 Temps d'exécution du comptage : 3.11s.
+
+### requête match (n:rdf_edge {p_value: \"http://www.w3.org/2000/01/rdf-schema#label\"}) using index n:rdf_edge(p_value) return n
+Temps d'exécution du comptage par boucle (hasNext/next): 39.6 
+
+

@@ -84,4 +84,4 @@ public class Main implements AutoCloseable {
 	}
 } 
 ```
-Temps d'exécution du comptage : 20s.
+Temps d'exécution du comptage : 3.11s.

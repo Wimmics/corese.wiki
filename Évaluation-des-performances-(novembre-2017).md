@@ -25,3 +25,14 @@ neo4j> match (n:rdf_edge {p_value: "http://www.w3.org/2000/01/rdf-schema#label"}
 1 row available after 92924 ms, consumed after another 2 ms
 ```
 
+En forçant l'utilisation de l'index de rdf_edge:p_value, on obtient des résultats nettement meilleurs :
+```
+neo4j> match (n:rdf_edge {p_value: "http://www.w3.org/2000/01/rdf-schema#label"}) using index n:rdf_edge(p_value) return count(n); 
++----------+
+| count(n) |
++----------+
+| 3168487  |
++----------+
+
+1 row available after 1867 ms, consumed after another 0 ms
+```

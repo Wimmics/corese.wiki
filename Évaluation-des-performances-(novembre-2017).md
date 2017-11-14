@@ -91,4 +91,25 @@ Temps d'exécution du comptage : 3.11s.
 ### requête match (n:rdf_edge {p_value: \"http://www.w3.org/2000/01/rdf-schema#label\"}) using index n:rdf_edge(p_value) return n
 Temps d'exécution du comptage par boucle (hasNext/next): 39.6 
 
+# Jointure 
+```sparql
 
+```
+ ## Requête en cypher
+```
+neo4j> profile  match (n:rdf_edge {s_value: "http://fr.dbpedia.org/resource/Antibes"}),(y:rdf_edge) where n.p_value=y.p_value and n.o_value=y.o_value return n;
++-----------------------------------------------------------------------------------------+
+| Plan      | Statement   | Version      | Planner | Runtime       | Time | DbHits | Rows |
++-----------------------------------------------------------------------------------------+
+| "PROFILE" | "READ_ONLY" | "CYPHER 3.2" | "COST"  | "INTERPRETED" | 1914 | 0      | 913  |
++-----------------------------------------------------------------------------------------+
+
++-----------------+----------------+------+---------+-----------+-------------+----------------------------+
+| Operator        | Estimated Rows | Rows | DB Hits | Cache H/M | Identifiers | Other                      |
++-----------------+----------------+------+---------+-----------+-------------+----------------------------+
+| +ProduceResults |              0 |  913 |       0 |       0/0 | n           |                            |
+| |               +----------------+------+---------+-----------+-------------+----------------------------+
+| +NodeIndexSeek  |              0 |  913 |     914 |       0/0 | n           | :rdf_edge(p_value,o_value) |
++-----------------+----------------+------+---------+-----------+-------------+----------------------------+
+
+368110 rows available after 161 ms, consumed after another 293821 ms```

@@ -141,9 +141,10 @@ Note: the OSSRH server used for the deployment is a "trusted server". Another on
 
 * From the documentation at http://central.sonatype.org/pages/requirements.html, only the GPG/PGP key has to be set up individually. The other requirements should already be setup in the Corese project.
     * Create a JIRA account on OSSRH, https://issues.sonatype.org/secure/Signup!default.jspa .
-    * ask to be added as a new maintainer to the repositories fr.inria.wimmics et fr.com.hp.hpl
+    * to be added in an existing repository: ask to be added as a new maintainer to the repositories fr.inria.wimmics et fr.com.hp.hpl
         * either adding a comment to the tickets https://issues.sonatype.org/browse/OSSRH-20333 and https://issues.sonatype.org/browse/OSSRH-20364
         * either opening a new ticket at https://issues.sonatype.org/secure/CreateIssue!default.jspa 
+    * to create a new repository: https://issues.sonatype.org/secure/CreateIssue.jspa?issuetype=21&pid=10134
     * GnuPG intallation, creation of public and private keys.  Creation of a new key and broadcast of the public key: http://central.sonatype.org/pages/working-with-pgp-signatures.html
         * installation of GnuPG : see. https://www.gnupg.org/download/ or with the package manager on your computer. gpg or gpg2 must be installed.
           [gpg|gpg2] --gen-key # gpg key generationn

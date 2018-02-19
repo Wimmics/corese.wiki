@@ -152,6 +152,7 @@ Note: the OSSRH server used for the deployment is a "trusted server". Another on
           [gpg|gpg2] --keyserver hkp://pool.sks-keyservers.net --send-keys <**public** key id to broadcast>
     * Deployment  
 ```bash   
+export GPG_TTY=$(tty) # otherwise it is not possible to enter the gpg key.
 mvn -T 2C clean deploy -Prelease -Dmaven.test.skip=true   
 # the deployment requires around 10 minutes before being fully effective on Central.     
 ```

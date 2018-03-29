@@ -40,7 +40,7 @@ The Corese server provides several functionalities available through a REST API:
 * [[install|corese-install]] and [[compile|corese-build]] the code.
 * launch the server:
 
-    `java -jar ./kgserver/target/corese-server-*-jar-with-dependencies.jar`
+    `java -jar ./kgserver/target/corese-server-*-jar-with-dependencies.jar -lh`
 
 ## Launch options
 

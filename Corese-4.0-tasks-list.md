@@ -12,7 +12,7 @@
     - [X] kgendpoint
   - [X] paquet à renommer : kgenv -> compiler
   - [X] renommer fr.inria.kgraph en fr.inria.core
-  - [ ] documenter Start (outil ligne de commande)
+- [ ] documenter Start (outil ligne de commande)
 - [X] création d'un paquet corese-test
   - [X] tests à récupérer de kgengine
   - [X] prendre les tests w3c de corese-core

@@ -1,8 +1,6 @@
-Backlog
-- [ ] corese-server (corese.inria.fr) : repoussé à après le 22 mars (risques d'instabilité)
 
-Pour le 20 mars : 
-- [ ] renommages des paquets
+- [X] corese-server (corese.inria.fr) : repoussé à après le 22 mars (risques d'instabilité) 
+- [X] renommages des paquets
   - [X] paquets à déplacer dans corese-lab 
     - [X] kg-dqp
     - [X] rif

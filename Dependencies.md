@@ -1,3 +1,5 @@
+[[__TOC__]]
+
 # corese-core dependencies for compile and runtime
 ## Internal dependencies
  corese-core -> compiler -> sparql -> kgram

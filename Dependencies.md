@@ -1,4 +1,9 @@
-[__TOC__]
+:toc: macro
+:toc-title:
+:toclevels: 99
+
+# Table of Contents
+toc::[]
 
 # corese-core dependencies for compile and runtime
 ## Internal dependencies

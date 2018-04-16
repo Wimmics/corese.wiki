@@ -1,4 +1,4 @@
-[[__TOC__]]
+[__TOC__]
 
 # corese-core dependencies for compile and runtime
 ## Internal dependencies

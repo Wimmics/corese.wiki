@@ -1,4 +1,4 @@
-[[_TOC_]]
+
 
 # corese-core dependencies for compile and runtime
 ## Internal dependencies
@@ -26,3 +26,13 @@ These modules depend only of slf4j-api
 |xerces	                      | xercesImpl       | 2.11.0          |                  ||
 |org.openrdf.sesame	      | sesame-rio-nquads| 4.1.1           | 4.1.2            |parser for nquad files |
 |org.apache.logging.log4j     |	log4j-slf4j-impl | 2.11.0          |                  | connector to log4j2 for slf4j |
+
+# corese-gui dependencies for compile and runtime
+
+| group Id                    | Artifact Id      | Current Version | Possible updates | Purpose/note | 
+| --------------------------- | --------------   | --------------- | ---------------- | ------- |
+|org.graphstream	      | gs-ui	         | 1.2             | 1.3              | graph diagram for construct requests |
+| org.apache.logging.log4j    | log4j-core       | 2.11.0          |                  | **no slf4j-log4j connection** |
+|fr.inria.corese              |	corese-core      | ${version}      |	              | |
+
+# corese-server dependencies for compile and runtime

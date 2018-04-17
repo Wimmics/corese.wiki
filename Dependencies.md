@@ -36,3 +36,18 @@ These modules depend only of slf4j-api
 |fr.inria.corese              |	corese-core      | ${version}      |	              | |
 
 # corese-server dependencies for compile and runtime
+
+Depends on corese-core.
+| group Id                    | Artifact Id      | Current Version | Possible updates | Purpose/note | 
+| --------------------------- | --------------   | --------------- | ---------------- | ------- |
+| javax.activation	      | activation       |	1.1	   | 1.1-rev-1/1.1.1  | Javabeans. Should be inluded in JSE >= 6.0 |
+| org.glassfish.metro         |	webservices-rt   |	2.1        | 2.2-b01, 2.2, **2.4**  | |
+| commons-vfs                 |	commons-vfs	 | 1.0	           |	20030518103800 | very old (update to commons-vfs2 ?)|
+| javax.servlet	              | servlet-api      | 	2.5	   | 3.0-alpha-1      | |	
+| org.glassfish.jersey.containers |	jersey-container-jetty-servlet |	2.26 | 	2.27 | |
+| org.glassfish.jersey.containers |	jersey-media-multipart |	2.26 | 	2.27 | |
+| org.glassfish.jersey.containers |	jersey-hk2 |	2.26 | 	2.27 | |
+| commons-io  |	commons-io |	2.2 |			2.3, **2.6** | |
+| commons-cli |	commons-cli |	1.4 |			 | very old, but up-to-date. |
+
+

@@ -1,4 +1,4 @@
-# [[corese-server|User documentation on corese-server]]
+# [[User documentation on corese-server|corese-server]]
 # Deployment on corese.inria.fr
 
 ## corese.inria.fr service 

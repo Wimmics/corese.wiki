@@ -22,5 +22,5 @@ Corese can be used in three ways:
 * [[Source Code Management]]
 * [[Hints on the Architecture]]
 * [[Notes on the W3C tests on SPARQL]]
-* [[Corese 4.0 tasks list]]
 * [[Dependencies]]
+* [[corese-server]]

@@ -1,9 +1,10 @@
 # [[corese-server|User documentation on corese-server]]
 # Deployment on corese.inria.fr
 
-  ## corese.inria.fr service 
+## corese.inria.fr service 
 
-     ### start and stop 
+### start and stop 
+
     ```
     $ ssh corese.inria.fr # Ildap login/passwords 
     $ sudo systemctl start corese # Start the server corese.inria.fr

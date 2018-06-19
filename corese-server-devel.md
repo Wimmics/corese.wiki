@@ -23,6 +23,19 @@ $ ls -la /usr/lib/systemd/system/corese.service
 
 ### Build a private key on corese.inria.fr
 As root user:
-  SERVICE_NAME=corese.inria.fr
-  openssl req -newkey rsa:4096 -keyout $SERVICE_NAME.key -out $SERVICE_NAME.csr -nodes -sha256 -subj "/CN=$SERVICE_NAME/OU=Wimmics/emailAddress=corese-cert@inria.fr"
+
+    SERVICE_NAME=corese.inria.fr
+    openssl req -newkey rsa:4096 -keyout $SERVICE_NAME.key -out $SERVICE_NAME.csr -nodes -sha256 -subj "/CN=$SERVICE_NAME/OU=Wimmics/emailAddress=corese-cert@inria.fr"
     
+It generates:
+* a certificate request in `corese.inria.fr.csr`
+* a private key in `corese.inria.fr.key`
+
+### Request a certificate
+From https://wiki.inria.fr/support/Demander_un_certificat_serveur , go to https://www.digicert.com/secure/requests/products?guest_key=5mqg57tmprvlw1ff to request a SSL certificate.
+Refer to the https://wiki.inria.fr/support/Demander_un_certificat_serveur documentation to fill in the fields. 
+**Please include corese-cert@inria.fr as one of the emails address to notify.**
+
+### Build the keystore
+
+

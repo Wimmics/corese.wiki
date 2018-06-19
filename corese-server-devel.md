@@ -19,25 +19,5 @@ Note that as any service, the server is launched as *`root`* user which makes th
 $ ls -la /usr/lib/systemd/system/corese.service
 -rw-r----- 1 root root 417 Apr 25 17:15 /usr/lib/systemd/system/corese.service
    
-## Build a certificate for https://corese.inria.fr
-
-### Build a private key on corese.inria.fr
-As root user:
-
-    SERVICE_NAME=corese.inria.fr
-    openssl req -newkey rsa:4096 -keyout $SERVICE_NAME.key -out $SERVICE_NAME.csr -nodes -sha256 -subj "/CN=$SERVICE_NAME/OU=Wimmics/emailAddress=corese-cert@inria.fr"
-    
-It generates:
-* a certificate request in `corese.inria.fr.csr`
-* a private key in `corese.inria.fr.key`
-
-### Request a certificate
-
-From https://wiki.inria.fr/support/Demander_un_certificat_serveur , go to https://www.digicert.com/secure/requests/products?guest_key=5mqg57tmprvlw1ff to request a SSL certificate.
-
-Refer to the https://wiki.inria.fr/support/Demander_un_certificat_serveur documentation to fill in the fields. 
-**Please include corese-cert@inria.fr as one of the emails address to notify.**
-
-### Build the keystore
-
+[[Build and install a certificate for https://corese.inria.fr|https://partage.inria.fr/share/page/site/corese-cert/document-details?nodeRef=workspace://SpacesStore/200b54ec-190a-41dd-9fcc-c10602df5a2c]]
 

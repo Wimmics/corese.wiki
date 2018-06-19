@@ -32,7 +32,9 @@ It generates:
 * a private key in `corese.inria.fr.key`
 
 ### Request a certificate
+
 From https://wiki.inria.fr/support/Demander_un_certificat_serveur , go to https://www.digicert.com/secure/requests/products?guest_key=5mqg57tmprvlw1ff to request a SSL certificate.
+
 Refer to the https://wiki.inria.fr/support/Demander_un_certificat_serveur documentation to fill in the fields. 
 **Please include corese-cert@inria.fr as one of the emails address to notify.**
 

@@ -19,7 +19,7 @@ Corese can be used in three ways:
 
 # Developers Documentation
 * [[Coding Style]]
-* [[Source Code Management and Maven Central Deployment]]
+* [[Source Code Management and Maven Central Deployment|Source Code Management]]
 * [[Hints on the Architecture]]
 * [[Notes on the W3C tests on SPARQL]]
 * [[Dependencies]]

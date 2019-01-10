@@ -161,6 +161,8 @@ Troubleshooting:
 Mvn logs are usually self-explanatory, even if sometimes long and verbose.  
 Look carefully to the report on the validating site. It can be easier to read the report on https://oss.sonatype.org/#stagingProfiles .  
 
+It is possible to check whether the artefacts where correctly uploaded event before the maven central search engine has been updated, by looking directly in the artefact repository at : https://repo1.maven.org/maven2/fr/inria/corese/ .
+
 References :
 
 * http://central.sonatype.org/pages/requirements.html : prerequisites list and how to fulfill it.

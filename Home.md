@@ -24,3 +24,4 @@ Corese can be used in three ways:
 * [[Notes on the W3C tests on SPARQL]]
 * [[Dependencies]]
 * [[Deployment on corese.inria.fr|corese-server-devel]]
+  * [[Update java on corese.inria or corese-qlf.inria.fr|https://partage.inria.fr/share/proxy/alfresco/slingshot/node/content/workspace/SpacesStore/f0ede028-fbb4-4121-9e29-6b22d9fe7d0b/Update%20java%20on%20corese.inria.fr%20and%20corese-qlf.inria.fr]]

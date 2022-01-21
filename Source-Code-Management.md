@@ -14,6 +14,9 @@
 - [Maven Central Deployment](#maven-central-deployment)
   - [Summary](#summary)
   - [Prerequisites](#prerequisites)
+  - [Deployment](#deployment)
+  - [Troubleshooting](#troubleshooting)
+  - [References](#references)
 
 # General Organisation
 
@@ -162,24 +165,26 @@ From the [sonatype documentation](http://central.sonatype.org/pages/requirements
 - Create a JIRA account on [OSSRH](https://issues.sonatype.org/secure/Signup!default.jspa).
   - to be added in an existing repository: ask to be added as a new maintainer to the repositories `fr.inria.corese` adding a comment to this [tickets](https://issues.sonatype.org/browse/OSSRH-77100).
   - to [create a new repository](https://issues.sonatype.org/secure/CreateIssue.jspa?issuetype=21&pid=10134).
-- GnuPG 
+- Configure GPG key.
   - intallation, creation of public and private keys (see [this documentation](http://central.sonatype.org/pages/working-with-pgp-signatures.html)).
-  - configure Maven (see [this documentation](https://central.sonatype.org/publish/publish-maven/#gpg-signed-components))
+  - configure Maven (see [this documentation](https://central.sonatype.org/publish/publish-maven/#gpg-signed-components)).
 
-- Deployment (requires around 10 minutes before being fully effective on Central)
+## Deployment
+
+Requires around 10 minutes before being fully effective on Central
 
 ```bash
-clean deploy -P maven-central-release
+mv clean deploy -P maven-central-release
 ```
 
-### Troubleshooting
+## Troubleshooting
 
-Mvn logs are usually self-explanatory, even if sometimes long and verbose.  
+Maven logs are usually self-explanatory, even if sometimes long and verbose.  
 Look carefully to the report on the validating site. It can be easier to read the report on <https://oss.sonatype.org/#stagingProfiles> .
 
 It is possible to check whether the artefacts where correctly uploaded event before the maven central search engine has been updated, by looking directly in the artefact repository at : <https://repo1.maven.org/maven2/fr/inria/corese/> .
 
-### References
+## References
 
 - <http://central.sonatype.org/pages/requirements.html>
 - <http://central.sonatype.org/pages/apache-maven.html>
